@@ -3,7 +3,9 @@ package graph
 
 import (
 	"context"
+	"crypto/rand"
 	_ "embed"
+	"encoding/hex"
 	"errors"
 	"fmt"
 	"strconv"
@@ -229,6 +231,63 @@ func (r *Resolver) UpdateJob(ctx context.Context, args struct {
 		return nil, fmt.Errorf("job %s not found", args.ID)
 	}
 	return toJob(*j), nil
+}
+
+func (r *Resolver) Companies(ctx context.Context) ([]string, error) {
+	return r.store.CompanyNames(ctx)
+}
+
+type addJobInput struct {
+	CompanyName string
+	JobTitle    string
+	PostingID   *string
+	Link        *string
+	PostedDate  *Date
+	Status      string // schema default: APPLIED
+	SalaryRange *string
+	Location    *string
+	Notes       *string
+}
+
+func (r *Resolver) AddJob(ctx context.Context, args struct{ Input addJobInput }) (*job, error) {
+	in := args.Input
+	m := store.ManualJob{
+		Status:      in.Status,
+		PostedDate:  dateToTime(in.PostedDate),
+		SalaryRange: in.SalaryRange,
+		Location:    in.Location,
+		Notes:       in.Notes,
+	}
+	var err error
+	if m.CompanyName, err = required("companyName", in.CompanyName); err != nil {
+		return nil, err
+	}
+	if m.JobTitle, err = required("jobTitle", in.JobTitle); err != nil {
+		return nil, err
+	}
+	if in.Link != nil {
+		m.Link = strings.TrimSpace(*in.Link)
+	}
+	if in.PostingID != nil {
+		m.PostingID = strings.TrimSpace(*in.PostingID)
+	}
+	if m.PostingID == "" {
+		m.PostingID = manualPostingID()
+	}
+
+	j, err := r.store.AddJob(ctx, m)
+	if err != nil {
+		return nil, err
+	}
+	return toJob(*j), nil
+}
+
+// manualPostingID makes a placeholder posting ID for a hand-entered job whose
+// real ID isn't known, e.g. "manual-20261128-1a2b3c4d".
+func manualPostingID() string {
+	b := make([]byte, 4)
+	rand.Read(b)
+	return "manual-" + time.Now().UTC().Format("20060102") + "-" + hex.EncodeToString(b)
 }
 
 // required trims s and rejects it if it's empty.

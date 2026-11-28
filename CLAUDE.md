@@ -11,7 +11,8 @@ Personal app for managing job postings I may apply to. Three parts:
 3. `bff/` — Go GraphQL API. Also runs scans: one plugin per company (`bff/plugins/`), orchestrated
    by `bff/scan/`, with progress streamed to the frontend over SSE.
 
-Jobs enter the database only through scans. There is one scan plugin per company (folder
+Jobs enter the database through scans, or by hand in the UI ("Add job") for companies that can't be
+scanned; hand-entered jobs are ordinary rows, treated like scanned ones. There is one scan plugin per company (folder
 `bff/plugins/<company>/`), and I pick the companies by hand (based on culture, ethics, etc.). Expect
 dozens, eventually hundreds. Scan history is in memory only, by design.
 

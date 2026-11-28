@@ -22,6 +22,10 @@ is kept out of the repo by `.gitignore` and Docker volumes.
 Clicking **Rescan job postings** in the UI starts a scan in the bff. The bff runs one plugin per
 configured company, saves any postings it hasn't seen before, and streams progress back to the UI.
 
+For companies that can't be scanned, **Add job** in the UI saves a job by hand. It's stored like a
+scanned job: if a plugin is added later for that company, a hand-entered job with the same company
+name and posting ID counts as already saved, and auto-expiration applies to it.
+
 | Part | Folder | Description |
 |------|--------|-------------|
 | Database | [`db/`](db/README.md) | PostgreSQL + Flyway migrations, plus a file archive of saved postings and submitted resumes/cover letters |

@@ -74,6 +74,9 @@ type Query {
     limit: Int = 50
     offset: Int = 0
   ): JobPage!
+
+  "Every distinct company name among saved jobs, alphabetically."
+  companies: [String!]!
 }
 
 enum JobSortField {
@@ -134,9 +137,35 @@ input UpdateJobInput {
   location: String
 }
 
+"""
+A job entered by hand, for a company no plugin scans. Blank optional fields are stored as null.
+"""
+input AddJobInput {
+  companyName: String!
+  jobTitle: String!
+  """
+  The company's own ID for the posting. When given, a plugin added later for this company
+  recognizes the job as already saved. Omitted or blank: a placeholder "manual-..." ID is used.
+  """
+  postingId: String
+  "URL to the posting. Omitted or blank: stored as an empty string."
+  link: String
+  postedDate: Date
+  status: JobStatus = APPLIED
+  salaryRange: String
+  location: String
+  notes: String
+}
+
 type Mutation {
   "Update one job by primary key. Errors if the job doesn't exist."
   updateJob(id: ID!, input: UpdateJobInput!): Job!
+
+  """
+  Save a job entered by hand. Errors if a job with the same company name and posting ID is
+  already saved.
+  """
+  addJob(input: AddJobInput!): Job!
 
   """
   Start scanning every configured company for new postings. Returns right away with the

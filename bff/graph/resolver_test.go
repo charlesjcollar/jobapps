@@ -10,6 +10,7 @@ import (
 	"path/filepath"
 	"sort"
 	"strconv"
+	"strings"
 	"testing"
 	"time"
 
@@ -362,5 +363,65 @@ func TestStoreExpiration(t *testing.T) {
 	}
 	if none, err := st.MarkExpired(ctx, nil, scan.ExpirableStatuses); err != nil || len(none) != 0 {
 		t.Errorf("MarkExpired(nil) = %v, %v", none, err)
+	}
+}
+
+func TestAddJobAndCompanies(t *testing.T) {
+	s, st := newTestSchema(t)
+	seed(t, st, newJob("Beta Corp", "B1", "Engineer"))
+
+	const add = `mutation($input: AddJobInput!) {
+		addJob(input: $input) { id companyName jobTitle postingId link postedDate status salaryRange location notes }
+	}`
+	type jobResp struct {
+		ID, CompanyName, JobTitle, PostingID, Link, Status string
+		PostedDate, SalaryRange, Location, Notes           *string
+	}
+	var got struct{ AddJob jobResp }
+
+	// Everything given; fields are trimmed.
+	mustExec(t, s, add, map[string]any{"input": map[string]any{
+		"companyName": " Acme ", "jobTitle": " Senior Engineer ", "postingId": " R-123 ",
+		"link": " https://example.com/jobs/R-123 ", "postedDate": "2026-11-01", "status": "INTERVIEWING",
+		"salaryRange": "$150k–$190k", "location": "Remote (US)", "notes": "referred",
+	}}, &got)
+	j := got.AddJob
+	if j.CompanyName != "Acme" || j.JobTitle != "Senior Engineer" || j.PostingID != "R-123" ||
+		j.Link != "https://example.com/jobs/R-123" || j.Status != "INTERVIEWING" ||
+		j.PostedDate == nil || *j.PostedDate != "2026-11-01" || j.SalaryRange == nil || j.Location == nil ||
+		j.Notes == nil || *j.Notes != "referred" {
+		t.Errorf("full add: got %+v", j)
+	}
+
+	// Minimal: status defaults to APPLIED, a placeholder posting ID is made, blanks are null.
+	mustExec(t, s, add, map[string]any{"input": map[string]any{
+		"companyName": "Acme", "jobTitle": "Engineer", "postingId": " ", "salaryRange": "  ",
+	}}, &got)
+	j = got.AddJob
+	if j.Status != "APPLIED" || !strings.HasPrefix(j.PostingID, "manual-") || j.Link != "" ||
+		j.PostedDate != nil || j.SalaryRange != nil || j.Location != nil || j.Notes != nil {
+		t.Errorf("minimal add: got %+v", j)
+	}
+
+	// Errors: blank required fields, duplicate posting.
+	for _, in := range []map[string]any{
+		{"companyName": " ", "jobTitle": "Engineer"},
+		{"companyName": "Acme", "jobTitle": ""},
+		{"companyName": "Acme", "jobTitle": "Again", "postingId": "R-123"},
+	} {
+		if errs := exec(t, s, add, map[string]any{"input": in}, nil); len(errs) == 0 {
+			t.Errorf("add %v: expected an error", in)
+		}
+	}
+
+	// A later scan treats the hand-entered job as already saved.
+	if ids := seed(t, st, newJob("Acme", "R-123", "Senior Engineer")); len(ids) != 0 {
+		t.Errorf("scan re-inserted a hand-entered job")
+	}
+
+	var cs struct{ Companies []string }
+	mustExec(t, s, `{ companies }`, nil, &cs)
+	if fmt.Sprint(cs.Companies) != "[Acme Beta Corp]" {
+		t.Errorf("companies = %v", cs.Companies)
 	}
 }

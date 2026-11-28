@@ -8,7 +8,10 @@ Backend-for-frontend: a small Go GraphQL API over the `jobs` table that also run
 
 The schema is in [`graph/schema.graphqls`](graph/schema.graphqls).
 
-- **Jobs**: `job`, `jobs` (filter, sort, paginate), `updateJob`. New jobs are only added by scans.
+- **Jobs**: `job`, `jobs` (filter, sort, paginate), `updateJob`, `addJob`, `companies`. New jobs are
+  added by scans, or by hand with `addJob` for companies that can't be scanned. Hand-entered jobs
+  are stored like scanned ones, so a plugin added later sees a job with the same company name and
+  posting ID as already saved.
 - **Scans**: `startScan`, `currentScan`, and the `scanUpdated` subscription
 
 ## Scans
@@ -167,6 +170,14 @@ type is Remote and whose locations include the US ("Remote (US)") or just "Remot
 "(Senior/Staff/Principal)" into titles; a combined level counts as its lowest, so "Software Engineer
 (Senior/Staff)" is kept and "(Staff/Principal)" isn't. Monarch's standing "Future Engineering
 Opportunities" posting is kept as an allowed title.
+
+### Companies that can't be scanned
+
+- **Indeed** (checked 2026-11). Indeed lists its own jobs only on its own site
+  (`indeed.com/cmp/Indeed/jobs`), and that page and Indeed's job search answer non-browser clients
+  with a Cloudflare captcha (HTTP 403). Getting past it would mean mimicking a browser, which the
+  rate-limit rule forbids. Indeed has no public board on Greenhouse, Ashby, Lever, SmartRecruiters,
+  Eightfold or Workday (its Workday tenant isn't public).
 
 ## Subscriptions over SSE
 

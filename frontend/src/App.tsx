@@ -5,6 +5,7 @@ import type { Job, JobFilter, JobSort } from "./types";
 import FilterBar from "./components/FilterBar";
 import JobsTable from "./components/JobsTable";
 import Pagination from "./components/Pagination";
+import AddJobModal from "./components/AddJobModal";
 import ScanModal from "./components/ScanModal";
 import Toasts from "./components/Toasts";
 import { useScan } from "./useScan";
@@ -22,6 +23,8 @@ export default function App() {
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
   const [reloadKey, setReloadKey] = useState(0);
+  const [adding, setAdding] = useState(false);
+  const [notice, setNotice] = useState<string | null>(null);
 
   // `filters` is what the filter bar shows; `appliedFilter` (a serialized JobFilter) is what the
   // table was queried with. Typing is debounced; other filter changes apply immediately.
@@ -32,6 +35,13 @@ export default function App() {
   const typingTimer = useRef<number | undefined>(undefined);
 
   useEffect(() => () => window.clearTimeout(typingTimer.current), []);
+
+  // The "Added …" notice hides itself after a few seconds.
+  useEffect(() => {
+    if (!notice) return;
+    const t = window.setTimeout(() => setNotice(null), 6000);
+    return () => window.clearTimeout(t);
+  }, [notice]);
 
   const applyFilters = (f: Filters) => {
     window.clearTimeout(typingTimer.current);
@@ -100,8 +110,11 @@ export default function App() {
       <header>
         <h1>Job Apps</h1>
         {loading && data && <span className="muted">Loading…</span>}
+        <button className="button header-action" onClick={() => setAdding(true)}>
+          Add job
+        </button>
         <button
-          className="button primary header-action"
+          className="button primary"
           onClick={scanning ? scan.openModal : scan.start}
           disabled={scan.starting}
         >
@@ -110,7 +123,26 @@ export default function App() {
       </header>
 
       {scan.modalOpen && <ScanModal scan={scan.scan} onClose={scan.closeModal} />}
+      {adding && (
+        <AddJobModal
+          onClose={() => setAdding(false)}
+          onAdded={(job) => {
+            setAdding(false);
+            setNotice(`Added ${job.jobTitle} at ${job.companyName}.`);
+            setReloadKey((k) => k + 1);
+          }}
+        />
+      )}
       <Toasts toasts={scan.toasts} onDismiss={scan.dismissToast} />
+
+      {notice && (
+        <div className="banner notice" role="status">
+          {notice}
+          <button className="toast-close" onClick={() => setNotice(null)} aria-label="Dismiss">
+            ×
+          </button>
+        </div>
+      )}
 
       {error && <div className="banner error">Couldn't load jobs: {error}</div>}
 
@@ -121,7 +153,7 @@ export default function App() {
       )}
 
       {data && data.totalCount === 0 && !dataFiltered && (
-        <p className="empty muted">No jobs yet. Click “Rescan job postings” to look for new ones.</p>
+        <p className="empty muted">No jobs yet. Click “Rescan job postings” to look for new ones, or “Add job” to enter one by hand.</p>
       )}
 
       {data && data.totalCount === 0 && dataFiltered && (

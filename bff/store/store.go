@@ -309,6 +309,57 @@ func (s *Store) InsertNew(ctx context.Context, jobs []NewJob) ([]Job, error) {
 	return inserted, tx.Commit()
 }
 
+// ManualJob is a job entered by hand in the UI, for companies no plugin scans.
+type ManualJob struct {
+	CompanyName string
+	JobTitle    string
+	PostingID   string
+	Link        string // "" when unknown
+	PostedDate  *time.Time
+	Status      string
+	SalaryRange *string // optional; blank = null
+	Location    *string
+	Notes       *string
+}
+
+// AddJob saves one hand-entered job and returns it. It's stored like any
+// scanned job, so a plugin added later for the same company and posting ID
+// treats it as already saved. Returns ErrDuplicate if that company and posting
+// ID are already saved.
+func (s *Store) AddJob(ctx context.Context, m ManualJob) (*Job, error) {
+	j, err := scanJob(s.db.QueryRowContext(ctx, `
+		INSERT INTO jobs (company_name, job_title, posting_id, link, posted_date, status, salary_range, location, notes)
+		VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9)
+		RETURNING `+jobColumns,
+		m.CompanyName, m.JobTitle, m.PostingID, m.Link, formatDate(m.PostedDate), m.Status,
+		blankToNil(m.SalaryRange), blankToNil(m.Location), blankToNil(m.Notes)))
+	if isUniqueViolation(err) {
+		return nil, ErrDuplicate
+	}
+	if err != nil {
+		return nil, err
+	}
+	return &j, nil
+}
+
+// CompanyNames returns every distinct saved company name, alphabetically.
+func (s *Store) CompanyNames(ctx context.Context) ([]string, error) {
+	rows, err := s.db.QueryContext(ctx, `SELECT company_name FROM jobs GROUP BY company_name ORDER BY lower(company_name), company_name`)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	names := []string{}
+	for rows.Next() {
+		var n string
+		if err := rows.Scan(&n); err != nil {
+			return nil, err
+		}
+		names = append(names, n)
+	}
+	return names, rows.Err()
+}
+
 // CompanyJobs returns the company's saved jobs whose status is one of statuses.
 func (s *Store) CompanyJobs(ctx context.Context, company string, statuses []string) ([]Job, error) {
 	rows, err := s.db.QueryContext(ctx, `SELECT `+jobColumns+` FROM jobs

@@ -356,6 +356,9 @@ select[data-status="EXPIRED"] { background: var(--status-rejected); }
 
 .header-action {
   margin-left: auto;
+}
+
+header .button {
   align-self: center;
 }
 
@@ -644,4 +647,82 @@ select[data-status="EXPIRED"] { background: var(--status-rejected); }
   padding: 6px 12px 4px;
   border-top: 1px solid var(--border);
   font-size: 12px;
+}
+
+/* Add job form */
+
+.job-form {
+  width: 600px;
+  max-height: 84vh;
+  overflow-y: auto;
+}
+
+.modal-backdrop:has(.job-form) {
+  padding-top: 6vh;
+}
+
+.form-intro {
+  margin: -8px 0 14px;
+  font-size: 13px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 14px;
+}
+
+.form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.form-grid label.wide {
+  grid-column: 1 / -1;
+}
+
+/* Form fields always show their border, unlike the spreadsheet-style table cells. */
+.form-grid input,
+.form-grid textarea,
+.form-grid select {
+  font-size: 14px;
+  font-weight: normal;
+  color: var(--text);
+  padding: 5px 8px;
+  border-color: var(--border-strong);
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+.form-grid textarea {
+  min-height: 4.5em;
+}
+
+.form-grid small {
+  font-weight: normal;
+}
+
+.required {
+  color: var(--error);
+}
+
+.form-error {
+  margin: 14px 0 0;
+}
+
+@media (max-width: 640px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.banner.notice {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--status-offer);
 }

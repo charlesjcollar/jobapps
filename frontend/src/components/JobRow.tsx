@@ -50,10 +50,14 @@ export default function JobRow({ job, onChange }: Props) {
     <tr>
       <td className="company">{job.companyName}</td>
       <td className="title">
-        <a href={job.link} target="_blank" rel="noopener noreferrer" title={job.link}>
-          {job.jobTitle}
-          <span aria-hidden className="external">↗</span>
-        </a>
+        {job.link ? (
+          <a href={job.link} target="_blank" rel="noopener noreferrer" title={job.link}>
+            {job.jobTitle}
+            <span aria-hidden className="external">↗</span>
+          </a>
+        ) : (
+          job.jobTitle
+        )}
         <div className="posting-id mono muted" title="Posting ID">{job.postingId}</div>
       </td>
       <td className="location">

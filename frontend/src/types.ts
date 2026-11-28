@@ -93,3 +93,17 @@ export interface JobFilter {
   /** Case-insensitive substring. */
   jobTitle?: string;
 }
+
+/** A job entered by hand (mirrors AddJobInput). Blank optional fields are saved as null. */
+export interface NewJob {
+  companyName: string;
+  jobTitle: string;
+  /** Omit for a placeholder "manual-..." ID. */
+  postingId?: string;
+  link?: string;
+  postedDate?: string | null;
+  status?: JobStatus;
+  salaryRange?: string;
+  location?: string;
+  notes?: string;
+}

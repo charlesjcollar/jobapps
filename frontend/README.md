@@ -25,6 +25,11 @@ only.
   can be closed while the scan keeps running (the button shows progress). Each company that fails
   raises a notification with the error, which stays until dismissed. The table reloads when the
   scan finishes.
+- **Add job** opens a form for entering a job by hand (for companies that can't be scanned).
+  Company and title are required; the company field suggests saved company names. Status defaults
+  to Applied. Leave the posting ID blank to get a placeholder `manual-...` ID, or enter the
+  company's own ID so a plugin added later recognizes the job. Jobs with no link show their title
+  as plain text.
 
 ## Stack
 

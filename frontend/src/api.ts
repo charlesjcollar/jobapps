@@ -1,4 +1,4 @@
-import type { Job, JobFilter, JobSort, JobUpdate, Scan } from "./types";
+import type { Job, JobFilter, JobSort, JobUpdate, NewJob, Scan } from "./types";
 
 const JOB_FIELDS = `
   id companyName jobTitle postingId link postedDate retrievedDate
@@ -44,6 +44,20 @@ export async function updateJob(id: string, input: JobUpdate): Promise<Job> {
     { id, input },
   );
   return data.updateJob;
+}
+
+export async function addJob(input: NewJob): Promise<Job> {
+  const data = await gql<{ addJob: Job }>(
+    `mutation($input: AddJobInput!) { addJob(input: $input) { ${JOB_FIELDS} } }`,
+    { input },
+  );
+  return data.addJob;
+}
+
+/** Every saved company name, alphabetically. */
+export async function listCompanies(): Promise<string[]> {
+  const data = await gql<{ companies: string[] }>(`{ companies }`, {});
+  return data.companies;
 }
 
 const SCAN_FIELDS = `
