@@ -109,8 +109,15 @@ export default function App() {
     <div className="app">
       <header>
         <h1>Job Apps</h1>
-        {loading && data && <span className="muted">Loading…</span>}
-        <button className="button header-action" onClick={() => setAdding(true)}>
+        <button
+          className="button header-action"
+          onClick={() => setReloadKey((k) => k + 1)}
+          disabled={loading}
+          title="Reload the listings from the database (a scan in progress keeps running)"
+        >
+          {loading && data ? "Refreshing…" : "Refresh"}
+        </button>
+        <button className="button" onClick={() => setAdding(true)}>
           Add job
         </button>
         <button

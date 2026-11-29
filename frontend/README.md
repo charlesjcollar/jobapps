@@ -25,6 +25,8 @@ only.
   can be closed while the scan keeps running (the button shows progress). Each company that fails
   raises a notification with the error, which stays until dismissed. The table reloads when the
   scan finishes.
+- **Refresh** reloads the listings from the database, keeping the current filters, sort and page.
+  Use it to see jobs a running scan has saved so far; the scan keeps running.
 - **Add job** opens a form for entering a job by hand (for companies that can't be scanned).
   Company and title are required; the company field suggests saved company names. Status defaults
   to Applied. Leave the posting ID blank to get a placeholder `manual-...` ID, or enter the
