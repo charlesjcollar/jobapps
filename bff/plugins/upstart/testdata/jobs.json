@@ -1,0 +1,64 @@
+{
+  "jobs": [
+    {
+      "id": 9100001,
+      "title": "Senior Backend Software Engineer, Example Loans",
+      "absolute_url": "https://careers.upstart.com/jobs?gh_jid=9100001",
+      "location": {"name": "United States | Remote"},
+      "first_published": "2026-10-27T10:00:00-04:00",
+      "updated_at": "2026-11-01T10:00:00-04:00",
+      "offices": [{"name": "Remote - United States", "location": null}],
+      "departments": [{"name": "Engineering Department"}],
+      "metadata": null,
+      "content": "&lt;p&gt;Bachelor’s degree and 5 years of professional software engineering experience.&lt;/p&gt;&lt;div class=&quot;title&quot;&gt;United States | Remote - Anticipated Base Salary Range&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$160,000&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$220,000 USD&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;Canada | Remote - Anticipated Base Salary Range&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$130,000&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$160,000 CAD&lt;/span&gt;&lt;/div&gt;"
+    },
+    {
+      "id": 9100002,
+      "title": "Software Engineer II, Example Platform",
+      "absolute_url": "",
+      "location": {"name": "Austin, TX, USA; United States | Remote"},
+      "first_published": "2026-11-12T10:00:00-05:00",
+      "offices": [{"name": "Austin, TX", "location": null}],
+      "departments": [{"name": "Engineering Department"}],
+      "metadata": null,
+      "content": "&lt;p&gt;3 years of professional software engineering experience.&lt;/p&gt;"
+    },
+    {
+      "id": 9100003,
+      "title": "Senior Frontend Software Engineer, Example Loans",
+      "location": {"name": "United States | Remote"},
+      "first_published": "2026-11-01T10:00:00Z",
+      "offices": [{"name": "Remote - United States, Canada", "location": null}],
+      "metadata": null,
+      "content": ""
+    },
+    {
+      "id": 9100004,
+      "title": "Senior Software Engineer, Example Office",
+      "location": {"name": "Burlingame, CA, USA; Columbus, OH, USA"},
+      "first_published": "2026-11-01T10:00:00Z",
+      "offices": [{"name": "Burlingame, CA", "location": null}],
+      "metadata": null,
+      "content": ""
+    },
+    {
+      "id": 9100005,
+      "title": "Principal Software Engineer, Example Pricing",
+      "location": {"name": "United States | Remote"},
+      "first_published": "2026-11-01T10:00:00Z",
+      "offices": [{"name": "Remote - United States", "location": null}],
+      "metadata": null,
+      "content": ""
+    },
+    {
+      "id": 9100006,
+      "title": "Senior Software Engineer, Example Risk",
+      "location": {"name": "United States | Remote"},
+      "first_published": "2026-11-01T10:00:00Z",
+      "offices": [{"name": "Remote - United States", "location": null}],
+      "metadata": null,
+      "content": "&lt;p&gt;8 years of professional software engineering experience.&lt;/p&gt;"
+    }
+  ],
+  "meta": {"total": 6}
+}

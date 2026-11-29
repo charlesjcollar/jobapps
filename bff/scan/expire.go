@@ -51,7 +51,7 @@ func WithExpirer(ctx context.Context, e Expirer) context.Context {
 // skipped, since that more likely means the site broke than that the company
 // has nothing open. It returns how many jobs were expired.
 func ExpireMissing(ctx context.Context, company string, openPostingIDs []string) (int, error) {
-	log := Logger(ctx)
+	log := Logger(ctx).With("company", company)
 	e, ok := ctx.Value(expirerKey{}).(Expirer)
 	if !ok || e == nil {
 		log.Info("skipping expiration check: no database")

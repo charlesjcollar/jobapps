@@ -1,0 +1,92 @@
+{
+  "jobs": [
+    {
+      "id": 8000001,
+      "title": "Senior Software Engineer, Example Payments",
+      "absolute_url": "http://block.xyz/careers/jobs/8000001?gh_jid=8000001",
+      "location": {"name": "Bay Area, CA, United States of America"},
+      "first_published": "2026-10-05T12:00:00-04:00",
+      "updated_at": "2026-11-01T12:00:00-04:00",
+      "offices": [{"name": "US - CA - Bay Area - Remote", "location": "United States"}],
+      "departments": [{"name": "Engineering - Example"}],
+      "metadata": [
+        {"name": "Career Site Function", "value": "Software Engineering", "value_type": "single_select"},
+        {"name": "Brands", "value": "Cash App", "value_type": "single_select"},
+        {"name": "Position open to remote", "value": true, "value_type": "yes_no"},
+        {"name": "Zone A Salary Range", "value": {"unit": "USD", "min_value": "200000.0", "max_value": "300000.0"}, "value_type": "currency_range"},
+        {"name": "Zone B Salary Range", "value": {"unit": "USD", "min_value": "190000.0", "max_value": "285000.0"}, "value_type": "currency_range"},
+        {"name": "Zone C Salary Range", "value": {"unit": "USD", "min_value": "180000.0", "max_value": "270000.0"}, "value_type": "currency_range"},
+        {"name": "Zone D Salary Range", "value": {"unit": "USD", "min_value": "170000.0", "max_value": "255000.0"}, "value_type": "currency_range"},
+        {"name": "Canada Zone A Pay Range", "value": {"unit": "CAD", "min_value": "150000.0", "max_value": "250000.0"}, "value_type": "currency_range"},
+        {"name": "EU Min to Max", "value": null, "value_type": "currency_range"}
+      ],
+      "content": "&lt;p&gt;Build example payment systems.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;5+ years of software engineering experience&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Zone A: $200,000 — $300,000 USD&lt;/p&gt;"
+    },
+    {
+      "id": 8000002,
+      "title": "Software Engineer, Example Ledger",
+      "absolute_url": "",
+      "location": {"name": "New York, NY, United States of America"},
+      "first_published": "2026-11-10T09:00:00-05:00",
+      "updated_at": "2026-11-10T09:00:00-05:00",
+      "offices": [{"name": "US - NY - NYC - Remote", "location": "United States"}],
+      "departments": [],
+      "metadata": [
+        {"name": "Career Site Function", "value": "Software Engineering", "value_type": "single_select"},
+        {"name": "Brands", "value": null, "value_type": "single_select"},
+        {"name": "Position open to remote", "value": true, "value_type": "yes_no"},
+        {"name": "Zone A Salary Range", "value": null, "value_type": "currency_range"}
+      ],
+      "content": "&lt;p&gt;Pay: $150,000 - $190,000 per year.&lt;/p&gt;"
+    },
+    {
+      "id": 8000003,
+      "title": "Senior Software Engineer, Example Office",
+      "location": {"name": "Bay Area, CA, United States of America"},
+      "first_published": "2026-11-01T09:00:00Z",
+      "metadata": [
+        {"name": "Career Site Function", "value": "Software Engineering"},
+        {"name": "Brands", "value": "Square"},
+        {"name": "Position open to remote", "value": false}
+      ],
+      "content": ""
+    },
+    {
+      "id": 8000004,
+      "title": "Senior Software Engineer, Example Cards",
+      "location": {"name": "Melbourne, Australia"},
+      "first_published": "2026-11-01T09:00:00Z",
+      "metadata": [
+        {"name": "Career Site Function", "value": "Software Engineering"},
+        {"name": "Brands", "value": "Afterpay"},
+        {"name": "Position open to remote", "value": true}
+      ],
+      "content": ""
+    },
+    {
+      "id": 8000005,
+      "title": "Senior Software Engineer, Example Platform",
+      "location": {"name": "Seattle, WA, United States of America"},
+      "first_published": "2026-11-01T09:00:00Z",
+      "metadata": [
+        {"name": "Career Site Function", "value": "Software Engineering"},
+        {"name": "Brands", "value": "Block"},
+        {"name": "Position open to remote", "value": true}
+      ],
+      "content": "&lt;p&gt;Significant experience (typically 7+ years for Senior, 10+ for Staff) in large codebases.&lt;/p&gt;"
+    },
+    {
+      "id": 8000006,
+      "title": "Account Executive, Example Sales",
+      "location": {"name": "Bay Area, CA, United States of America"},
+      "first_published": "2026-11-01T09:00:00Z",
+      "metadata": [
+        {"name": "Career Site Function", "value": "Sales"},
+        {"name": "Brands", "value": "Square"},
+        {"name": "Position open to remote", "value": true}
+      ],
+      "content": ""
+    }
+  ],
+  "meta": {"total": 6}
+}

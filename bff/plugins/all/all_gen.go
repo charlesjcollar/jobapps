@@ -7,7 +7,9 @@ package all
 import (
 	_ "jobapps/bff/plugins/airbnb"
 	_ "jobapps/bff/plugins/alpaca"
+	_ "jobapps/bff/plugins/block"
 	_ "jobapps/bff/plugins/demo"
 	_ "jobapps/bff/plugins/monarchmoney"
 	_ "jobapps/bff/plugins/netflix"
+	_ "jobapps/bff/plugins/upstart"
 )

@@ -171,6 +171,26 @@ type is Remote and whose locations include the US ("Remote (US)") or just "Remot
 (Senior/Staff)" is kept and "(Staff/Principal)" isn't. Monarch's standing "Future Engineering
 Opportunities" posting is kept as an allowed title.
 
+### Block
+
+Block's careers page (`block.xyz/careers/jobs`) is built from its Greenhouse board ("block"), which
+holds every brand's postings. Each posting is saved under its brand's name ("Block", "Cash App",
+"Square", "Afterpay"), and auto-expiration checks every brand name. The plugin keeps postings whose
+"Career Site Function" is Software Engineering (the page's Teams filter) and that are marked "Position
+open to remote", with a US location. Block lists a remote role under its hub city, so the saved location
+is "Remote (US)". The salary is Block's US pay zones combined: the lowest zone's minimum to the highest
+zone's maximum. Many of Block's Senior postings ask for 7+ or 8+ years and are dropped by the 6-year
+limit; raise `MaxYearsRequired` in `Criteria` to keep them.
+
+### Upstart
+
+Upstart's careers page (`careers.upstart.com`) is built from its Greenhouse board ("upstart"). The
+plugin keeps software engineer, backend and full stack titles ("Software Engineer II" counts as
+"Software Engineer") and skips any title that says Frontend. One of the posting's locations must be
+remote in the US, e.g. "United States | Remote"; Upstart joins several locations with ";" and each is
+checked on its own. The salary is the first range in the description, which is the US one (a Canada
+range in CAD may follow).
+
 ### Companies that can't be scanned
 
 - **Indeed** (checked 2026-11). Indeed lists its own jobs only on its own site

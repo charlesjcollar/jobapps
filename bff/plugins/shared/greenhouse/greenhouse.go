@@ -84,6 +84,39 @@ func (j Job) Field(name string) string {
 	return ""
 }
 
+// CurrencyRange returns a "currency_range" metadata field, e.g. a salary
+// range stored as {"unit": "USD", "min_value": "176120.0", "max_value":
+// "264180.0"}. ok is false if the field is missing, empty, or not a range.
+func (j Job) CurrencyRange(name string) (unit string, min, max float64, ok bool) {
+	for _, m := range j.Metadata {
+		if !strings.EqualFold(strings.TrimSpace(m.Name), name) {
+			continue
+		}
+		v, isMap := m.Value.(map[string]any)
+		if !isMap {
+			return "", 0, 0, false
+		}
+		num := func(k string) (float64, bool) {
+			switch x := v[k].(type) {
+			case string:
+				f, err := strconv.ParseFloat(strings.TrimSpace(x), 64)
+				return f, err == nil
+			case float64:
+				return x, true
+			}
+			return 0, false
+		}
+		lo, okLo := num("min_value")
+		hi, okHi := num("max_value")
+		unit, _ = v["unit"].(string)
+		if !okLo || !okHi || hi <= 0 {
+			return "", 0, 0, false
+		}
+		return unit, lo, hi, true
+	}
+	return "", 0, 0, false
+}
+
 // HasField reports whether the posting has a metadata field with this name.
 func (j Job) HasField(name string) bool {
 	for _, m := range j.Metadata {
