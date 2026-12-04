@@ -11,5 +11,6 @@ import (
 	_ "jobapps/bff/plugins/demo"
 	_ "jobapps/bff/plugins/monarchmoney"
 	_ "jobapps/bff/plugins/netflix"
+	_ "jobapps/bff/plugins/okta"
 	_ "jobapps/bff/plugins/upstart"
 )

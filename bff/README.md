@@ -66,7 +66,7 @@ plugins/
     eightfold/         client for career sites hosted on Eightfold
     greenhouse/        client for Greenhouse job boards (one request returns every posting)
     ashby/             client for Ashby job boards (one request, includes structured pay)
-    jobtext/           HTML to text, years-of-experience and salary parsing
+    jobtext/           HTML to text, years-of-experience and salary parsing, US place names
   netflix/             one folder per company
     netflix.go         Criteria (the filters) at the top, then the scan
     netflix_test.go
@@ -190,6 +190,16 @@ plugin keeps software engineer, backend and full stack titles ("Software Enginee
 remote in the US, e.g. "United States | Remote"; Upstart joins several locations with ";" and each is
 checked on its own. The salary is the first range in the description, which is the US one (a Canada
 range in CAD may follow).
+
+### Okta
+
+Okta's careers page (`okta.com/company/careers`) is built from its Greenhouse board ("okta"). Okta
+marks remote roles with remote "offices" named by state or region ("Oregon Remote", "US Remote West
+Coast", "Ireland Remote"), while the location field usually names a hub city. The plugin keeps
+postings where an office or location is remote and names a US place (the country, a state, or D.C.;
+the list is `jobtext.USPlaces`), and saves those remote places as the location. Titles follow the
+usual rules: software engineer, backend and full stack, no Frontend. Okta states one salary range,
+for a named area (often the San Francisco Bay Area).
 
 ### Companies that can't be scanned
 

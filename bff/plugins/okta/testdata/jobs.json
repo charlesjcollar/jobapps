@@ -1,0 +1,62 @@
+{
+  "jobs": [
+    {
+      "id": 9300001,
+      "title": "Senior Software Engineer - Example Infrastructure",
+      "absolute_url": "https://www.okta.com/company/careers/opportunity/9300001?gh_jid=9300001",
+      "location": {"name": "San Francisco, California"},
+      "first_published": "2026-09-24T16:09:28-04:00",
+      "updated_at": "2026-12-01T11:00:00-05:00",
+      "offices": [{"id": 1, "name": "Oregon Remote", "location": null}],
+      "departments": [{"name": "Engineering"}],
+      "metadata": [{"name": "Minimum Salary", "value": null}],
+      "content": "&lt;p&gt;Build example infrastructure.&lt;/p&gt;&lt;p&gt;The annual base salary range for this position for candidates located in the San Francisco Bay area is between: $160,000 — $220,000 USD&lt;/p&gt;"
+    },
+    {
+      "id": 9300002,
+      "title": "Software Engineer II, Example Platform",
+      "location": {"name": "California Remote; San Francisco, CA, United States; Texas Remote"},
+      "first_published": "2026-11-20T10:00:00Z",
+      "offices": [{"id": 2, "name": "US Remote West Coast", "location": null}],
+      "metadata": null,
+      "content": "&lt;p&gt;3+ years of software engineering experience.&lt;/p&gt;"
+    },
+    {
+      "id": 9300003,
+      "title": "Senior Software Engineer - Example Identity",
+      "location": {"name": "Dublin"},
+      "first_published": "2026-11-20T10:00:00Z",
+      "offices": [{"id": 3, "name": "Ireland Remote", "location": null}],
+      "metadata": null,
+      "content": ""
+    },
+    {
+      "id": 9300004,
+      "title": "Senior Software Engineer",
+      "location": {"name": "San Francisco, CA, United States"},
+      "first_published": "2026-11-20T10:00:00Z",
+      "offices": [{"id": 4, "name": "San Francisco", "location": null}],
+      "metadata": null,
+      "content": ""
+    },
+    {
+      "id": 9300005,
+      "title": "Senior Frontend Engineer, Example UI",
+      "location": {"name": "Texas Remote"},
+      "first_published": "2026-11-20T10:00:00Z",
+      "offices": [{"id": 5, "name": "Texas Remote", "location": null}],
+      "metadata": null,
+      "content": ""
+    },
+    {
+      "id": 9300006,
+      "title": "Senior Solutions Engineer, Example",
+      "location": {"name": "Chicago, Illinois"},
+      "first_published": "2026-11-20T10:00:00Z",
+      "offices": [{"id": 6, "name": "Illinois Remote", "location": null}],
+      "metadata": null,
+      "content": ""
+    }
+  ],
+  "meta": {"total": 6}
+}
