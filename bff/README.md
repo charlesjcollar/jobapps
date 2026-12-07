@@ -216,6 +216,14 @@ remote-elsewhere ones ("Remote - Europe"). Titles follow the usual rules (Wikime
 description states the pay range for US-based applicants ("US$ 116,633 to US$ 181,243"); hourly
 rates aren't saved as a salary.
 
+### Tekmetric
+
+Tekmetric's careers page (`tekmetric.com/careers`) loads its openings from its Greenhouse board
+("tekmetric"). Every Tekmetric posting lists the "Remote" office, even ones based only in Houston, so
+the plugin goes by the location field alone: it keeps postings where one of the choices (joined with
+" or ") is remote in the US ("Remote", "Remote, US", "Houston, Texas or Remote") or is just the
+country ("United States"). Titles follow the usual rules. Postings usually don't state pay.
+
 ### Companies that can't be scanned
 
 - **Indeed** (checked 2026-11). Indeed lists its own jobs only on its own site
