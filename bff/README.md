@@ -201,6 +201,17 @@ the list is `jobtext.USPlaces`), and saves those remote places as the location. 
 usual rules: software engineer, backend and full stack, no Frontend. Okta states one salary range,
 for a named area (often the San Francisco Bay Area).
 
+### Wikimedia Foundation
+
+The Wikimedia Foundation's jobs page (`wikimediafoundation.org/jobs/`) is a hand-edited page linking
+to its Greenhouse board ("wikimedia"), so the plugin reads the board. The Foundation is remote-first
+and hires in many countries; most postings say only "Remote". The plugin keeps postings whose
+location is remote anywhere ("Remote", "Remote (Worldwide)") or remote in a US place, and drops
+remote-elsewhere ones ("Remote - Europe"). Titles follow the usual rules, and also skip mobile app
+roles (Android, iOS, Mobile) and contract work (Wikimedia marks it "(Contract)" in the title). Each
+description states the pay range for US-based applicants ("US$ 116,633 to US$ 181,243"); hourly
+rates aren't saved as a salary.
+
 ### Companies that can't be scanned
 
 - **Indeed** (checked 2026-11). Indeed lists its own jobs only on its own site

@@ -13,4 +13,5 @@ import (
 	_ "jobapps/bff/plugins/netflix"
 	_ "jobapps/bff/plugins/okta"
 	_ "jobapps/bff/plugins/upstart"
+	_ "jobapps/bff/plugins/wikimedia"
 )

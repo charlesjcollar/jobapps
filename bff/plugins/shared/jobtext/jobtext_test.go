@@ -63,6 +63,7 @@ func TestSalaryRange(t *testing.T) {
 		"Pay: $150k–$190k plus equity":                                    "$150,000 – $190,000",
 		"Base salary $120,000 to $165,000 per year":                       "$120,000 – $165,000",
 		"We give a $50 - $100 stipend. Salary $200,000 - $250,000":        "$200,000 – $250,000",
+		"US range is US$ 116,633 to US$ 181,243 with":                     "$116,633 – $181,243",
 		"Competitive salary":                                              "",
 	}
 	for in, want := range cases {

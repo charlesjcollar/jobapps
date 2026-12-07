@@ -135,10 +135,10 @@ func splitSentences(text string) []string {
 	return sentenceEnd.Split(text, -1)
 }
 
-var salaryRe = regexp.MustCompile(`(?i)\$\s?(\d[\d,]*(?:\.\d+)?)\s?(k)?\s*(?:-|–|—|to)\s*\$\s?(\d[\d,]*(?:\.\d+)?)\s?(k)?`)
+var salaryRe = regexp.MustCompile(`(?i)\$\s?(\d[\d,]*(?:\.\d+)?)\s?(k)?\s*(?:-|–|—|to)\s*(?:US\s?)?\$\s?(\d[\d,]*(?:\.\d+)?)\s?(k)?`)
 
 // SalaryRange finds the first dollar range in text ("$150,000 - $190,000",
-// "$150k–$190k") and returns it normalized as "$150,000 – $190,000", or "".
+// "$150k–$190k", "US$ 150,000 to US$ 190,000") and returns it normalized as "$150,000 – $190,000", or "".
 // Ranges whose numbers look too small to be salaries (under $1,000) are ignored.
 func SalaryRange(text string) string {
 	for _, m := range salaryRe.FindAllStringSubmatch(text, -1) {
