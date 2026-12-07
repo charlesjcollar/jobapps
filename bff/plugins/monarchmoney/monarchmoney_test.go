@@ -35,7 +35,7 @@ func TestCheck(t *testing.T) {
 		wantReject string // substring of the reason; "" = kept
 	}{
 		{job("Future Engineering Opportunities", "Remote", "Remote"), "", ""},
-		{job("Senior Software Engineer, Mobile", "Remote", "Remote (US)"), "", ""},
+		{job("Senior Software Engineer, Mobile", "Remote", "Remote (US)"), "", `"Mobile"`},
 		{job("Software Engineer, Backend", "Remote", "Remote (US)", "Remote (Canada)"), "", ""},
 		{job("Senior Full-Stack Engineer", "Remote", "Remote (USA)"), "", ""},
 		{job("Senior Product Engineer", "Remote", "Remote - United States"), "", ""},
@@ -47,7 +47,7 @@ func TestCheck(t *testing.T) {
 		{job("Software Engineer (Senior/Staff/Principal), Platform", "Remote", "Remote (US)"), "", ""},
 		{job("Software Engineer (Staff/Principal)", "Remote", "Remote (US)"), "", `"Staff"`},
 		{job("Staff/Principal Software Engineer", "Remote", "Remote (US)"), "", "doesn't start"},
-		{job("Software Engineer (iOS/Android)", "Remote", "Remote (US)"), "", ""},
+		{job("Software Engineer (iOS/Android)", "Remote", "Remote (US)"), "", `"Android"`},
 
 		{job("Future Opportunities", "Remote", "Remote"), "", "doesn't start"},
 		{job("IT Support Engineer", "Remote", "Remote"), "", "doesn't start"},

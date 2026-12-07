@@ -52,6 +52,9 @@ func TestCheck(t *testing.T) {
 		{job("Senior Software Engineer, Frontend", remoteUS), "", `"Frontend"`},
 		{job("Software Engineer, Front-End Platform", remoteUS), "", `"Front-End"`},
 		{job("Software Engineer (Front End)", remoteUS), "", `"Front End"`},
+		{job("Senior Software Engineer, iOS", remoteUS), "", `"iOS"`},
+		{job("Software Engineer, Mobile Platform", remoteUS), "", `"Mobile"`},
+		{job("Software Engineer (Contract)", remoteUS), "", `"Contract"`},
 
 		// Other titles dropped.
 		{job("Principal Software Engineer, Core Pricing", remoteUS), "", "doesn't start"},

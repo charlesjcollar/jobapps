@@ -37,8 +37,14 @@ var Criteria = Filter{
 		"Senior Fullstack Engineer",
 	},
 	// Title must not contain any of these words or phrases (case-insensitive,
-	// whole words: "Intern" doesn't match "Internal").
-	TitleExcludes: []string{"Staff", "Principal", "Manager", "Security", "Intern", "in Test"},
+	// whole words: "Intern" doesn't match "Internal"). Frontend-only and
+	// mobile app roles are skipped, as is contract work.
+	TitleExcludes: []string{
+		"Staff", "Principal", "Manager", "Security", "Intern", "in Test",
+		"Frontend", "Front-End", "Front End",
+		"Android", "iOS", "Mobile",
+		"Contract", "Contractor",
+	},
 
 	// The posting's location or one of its offices must name one of these
 	// (whole words, so "US" doesn't match "Campus").

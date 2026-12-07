@@ -45,8 +45,14 @@ var Criteria = Filter{
 		"Senior Product Engineer",
 	},
 	// Title must not contain any of these words or phrases (case-insensitive,
-	// whole words: "Intern" doesn't match "Internal").
-	TitleExcludes: []string{"Staff", "Principal", "Manager", "Security", "Intern", "in Test", "Quality"},
+	// whole words: "Intern" doesn't match "Internal"). Frontend-only and
+	// mobile app roles are skipped, as is contract work.
+	TitleExcludes: []string{
+		"Staff", "Principal", "Manager", "Security", "Intern", "in Test", "Quality",
+		"Frontend", "Front-End", "Front End",
+		"Android", "iOS", "Mobile",
+		"Contract", "Contractor",
+	},
 
 	// The location must name one of these (whole words, ignoring case). If the
 	// location is just "Remote", the posting's offices are checked instead.

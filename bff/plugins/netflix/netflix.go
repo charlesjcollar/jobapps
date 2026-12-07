@@ -40,8 +40,14 @@ var Criteria = Filter{
 		"Software Engineering",
 	},
 	// Title must not contain any of these words or phrases (case-insensitive,
-	// whole words: "Intern" doesn't match "Internal").
-	TitleExcludes: []string{"in Test", "Staff", "Principal", "Intern", "Manager"},
+	// whole words: "Intern" doesn't match "Internal"). Frontend-only and
+	// mobile app roles are skipped, as is contract work.
+	TitleExcludes: []string{
+		"in Test", "Staff", "Principal", "Intern", "Manager",
+		"Frontend", "Front-End", "Front End",
+		"Android", "iOS", "Mobile",
+		"Contract", "Contractor",
+	},
 
 	// Netflix puts levels in titles: "Software Engineer 5", "(L5)", "(4/5)".
 	// 4 is mid-level, 5 senior, 6 roughly staff, 7 principal. A posting is kept

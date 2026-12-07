@@ -43,8 +43,14 @@ var Criteria = Filter{
 		"Future Engineering Opportunities",
 	},
 	// Title must not contain any of these words or phrases (case-insensitive,
-	// whole words: "Intern" doesn't match "Internal").
-	TitleExcludes: []string{"Staff", "Principal", "Manager", "Security", "Intern", "in Test", "Quality"},
+	// whole words: "Intern" doesn't match "Internal"). Frontend-only and
+	// mobile app roles are skipped, as is contract work.
+	TitleExcludes: []string{
+		"Staff", "Principal", "Manager", "Security", "Intern", "in Test", "Quality",
+		"Frontend", "Front-End", "Front End",
+		"Android", "iOS", "Mobile",
+		"Contract", "Contractor",
+	},
 
 	// Monarch lists several levels in one title, e.g. "(Senior/Staff/Principal)".
 	// A combined level counts as its lowest level: if any of the listed levels

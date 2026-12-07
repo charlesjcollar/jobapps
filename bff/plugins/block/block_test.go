@@ -44,6 +44,9 @@ func TestCheck(t *testing.T) {
 		{job("Senior Software Engineer, Payments", us, "Software Engineering", true), "", ""},
 		{job("Software Engineer, Data Platform", "New York, NY, United States of America", "Software Engineering", true), "", ""},
 		{job("Senior Full-Stack Engineer", "Seattle, WA, USA", "Software Engineering", true), "", ""},
+		{job("Senior Software Engineer, Android", us, "Software Engineering", true), "", `"Android"`},
+		{job("Software Engineer, Front-End", us, "Software Engineering", true), "", `"Front-End"`},
+		{job("Software Engineer (Contract)", us, "Software Engineering", true), "", `"Contract"`},
 
 		{job("Senior Software Engineer", us, "Artificial Intelligence", true), "", `function is "Artificial Intelligence"`},
 		{job("Senior Software Engineer", us, "Software Engineering", false), "", "not open to remote"},

@@ -31,6 +31,9 @@ func TestCheckListing(t *testing.T) {
 		{"Software Engineer (5/6), Studio", us, "remote_local", ""}, // lowest level is 5
 		{"Full Stack Software Engineer (4/5), Games", us, "remote_local", ""},
 		{"Software Developer", us, "remote_local", ""},
+		{"Software Engineer 5 - Android", us, "remote_local", `"Android"`},
+		{"Senior Software Engineer (L5), Frontend", us, "remote_local", `"Frontend"`},
+		{"Software Engineer (Contract)", us, "remote_local", `"Contract"`},
 		{"Software Engineer", us, "", ""}, // no level or work type listed
 		{"Software Engineer 6 - Platform", us, "onsite", "level 6"},
 		{"Senior Software Engineer (L6)", us, "onsite", "level 6"},

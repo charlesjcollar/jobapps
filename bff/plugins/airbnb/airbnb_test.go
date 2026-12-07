@@ -46,6 +46,9 @@ func TestCheck(t *testing.T) {
 		{job("Senior Full Stack Engineer, Tools", "United States", "Remote"), "", ""},
 		{job("Senior Software Engineer, Prototyping (Full Stack)", "United States", "Remote"), "", ""},
 		{job("Senior Software Engineer, Internal Tools", "United States", "Remote"), "", ""},
+		{job("Senior Software Engineer, iOS", "United States", "Remote"), "", `"iOS"`},
+		{job("Senior Software Engineer, Front End", "United States", "Remote"), "", `"Front End"`},
+		{job("Software Engineer, Payments (Contractor)", "United States", "Remote"), "", `"Contractor"`},
 		// Location is a city, but the office says US and the role is remote.
 		{job("Senior Software Engineer", "San Francisco, CA", "Remote", "San Francisco, United States"), "", ""},
 		{job("Senior Software Engineer", "United States", "remote"), "", ""},

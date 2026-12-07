@@ -49,8 +49,14 @@ var Criteria = Filter{
 		"Senior Product Engineer",
 	},
 	// Title must not contain any of these words or phrases (case-insensitive,
-	// whole words: "Intern" doesn't match "Internal").
-	TitleExcludes: []string{"Staff", "Principal", "Manager", "Security", "Intern", "in Test", "Quality"},
+	// whole words: "Intern" doesn't match "Internal"). Frontend-only and
+	// mobile app roles are skipped, as is contract work.
+	TitleExcludes: []string{
+		"Staff", "Principal", "Manager", "Security", "Intern", "in Test", "Quality",
+		"Frontend", "Front-End", "Front End",
+		"Android", "iOS", "Mobile",
+		"Contract", "Contractor",
+	},
 
 	// Keep only postings marked "Position open to remote".
 	RemoteOnly: true,

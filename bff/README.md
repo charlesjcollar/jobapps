@@ -95,6 +95,10 @@ Without `-db`, the expiration check is skipped.
 Each plugin keeps its filters in a `Criteria` value at the top of its main file (e.g.
 `netflix/netflix.go`). Edit it, check with `go run ./cmd/plugin -v <id>`, then rebuild.
 
+Every plugin's `TitleExcludes` skips frontend, mobile app and contract roles: titles containing
+Frontend / Front-End / Front End, Android / iOS / Mobile, or Contract / Contractor (whole words).
+New plugins should do the same.
+
 ### Adding a plugin
 
 1. Create `plugins/<company>/` with a type implementing `scan.Plugin`:
@@ -186,7 +190,7 @@ limit; raise `MaxYearsRequired` in `Criteria` to keep them.
 
 Upstart's careers page (`careers.upstart.com`) is built from its Greenhouse board ("upstart"). The
 plugin keeps software engineer, backend and full stack titles ("Software Engineer II" counts as
-"Software Engineer") and skips any title that says Frontend. One of the posting's locations must be
+"Software Engineer") and skips frontend, mobile and contract titles. One of the posting's locations must be
 remote in the US, e.g. "United States | Remote"; Upstart joins several locations with ";" and each is
 checked on its own. The salary is the first range in the description, which is the US one (a Canada
 range in CAD may follow).
@@ -198,7 +202,7 @@ marks remote roles with remote "offices" named by state or region ("Oregon Remot
 Coast", "Ireland Remote"), while the location field usually names a hub city. The plugin keeps
 postings where an office or location is remote and names a US place (the country, a state, or D.C.;
 the list is `jobtext.USPlaces`), and saves those remote places as the location. Titles follow the
-usual rules: software engineer, backend and full stack, no Frontend. Okta states one salary range,
+usual rules: software engineer, backend and full stack, no frontend, mobile or contract roles. Okta states one salary range,
 for a named area (often the San Francisco Bay Area).
 
 ### Wikimedia Foundation
@@ -207,8 +211,8 @@ The Wikimedia Foundation's jobs page (`wikimediafoundation.org/jobs/`) is a hand
 to its Greenhouse board ("wikimedia"), so the plugin reads the board. The Foundation is remote-first
 and hires in many countries; most postings say only "Remote". The plugin keeps postings whose
 location is remote anywhere ("Remote", "Remote (Worldwide)") or remote in a US place, and drops
-remote-elsewhere ones ("Remote - Europe"). Titles follow the usual rules, and also skip mobile app
-roles (Android, iOS, Mobile) and contract work (Wikimedia marks it "(Contract)" in the title). Each
+remote-elsewhere ones ("Remote - Europe"). Titles follow the usual rules (Wikimedia marks contract work
+"(Contract)" in the title, so those are skipped). Each
 description states the pay range for US-based applicants ("US$ 116,633 to US$ 181,243"); hourly
 rates aren't saved as a salary.
 
