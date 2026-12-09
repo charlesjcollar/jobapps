@@ -65,7 +65,9 @@ plugins/
     web/               polite HTTP client: per-host pacing, retries, backoff on 429
     eightfold/         client for career sites hosted on Eightfold
     greenhouse/        client for Greenhouse job boards (one request returns every posting)
-    ashby/             client for Ashby job boards (one request, includes structured pay)
+    ashby/             client for Ashby job boards (one request, includes structured pay; or the
+                       hosted pages, for boards with the API turned off)
+    successfactors/    client for SAP SuccessFactors career sites (HTML search and posting pages)
     jobtext/           HTML to text, years-of-experience and salary parsing, US place names
   netflix/             one folder per company
     netflix.go         Criteria (the filters) at the top, then the scan
@@ -223,6 +225,29 @@ Tekmetric's careers page (`tekmetric.com/careers`) loads its openings from its G
 the plugin goes by the location field alone: it keeps postings where one of the choices (joined with
 " or ") is remote in the US ("Remote", "Remote, US", "Houston, Texas or Remote") or is just the
 country ("United States"). Titles follow the usual rules. Postings usually don't state pay.
+
+### Avaya
+
+Avaya's careers site (`careers.avaya.com`) runs on SAP SuccessFactors, which has no public JSON API,
+so `shared/successfactors` reads the server-rendered search pages (25 postings each, paged with
+`startrow`) and each candidate's posting page. robots.txt allows both. Titles and location are
+checked on the search results; only candidates' pages are fetched, for the description (years of
+experience and the "pay range … from $X to $Y", which Avaya says covers salary plus bonus). Remote US
+roles are written "Virtual, US" or "Virtual, FL, US"; the last part is the country code, so "Virtual,
+CA" is Canada. Avaya's senior roles ask for 10+ years, so its `MaxYearsRequired` is 10, not 6. The
+search page's Category filter has no categories on this site: picking one shows "no open positions
+matching" followed by the 10 most recent postings, so the plugin checks every posting, and the client
+treats a no-matches page as empty.
+
+### Cherry
+
+Cherry's Ashby board (`jobs.ashbyhq.com/withcherry`) has Ashby's posting API turned off (it answers
+404), so `ashby.HostedClient` reads the hosted pages instead: the board page embeds every posting's
+title, team, location and workplace type in `window.__appData`, and each candidate's own page adds its
+description. robots.txt allows these pages (it disallows only `/api/` and a few others). The pages
+don't say when a posting went up, so Cherry jobs have no posted date, and Cherry doesn't list pay.
+Titles follow the usual rules, plus "Mid-Level Software Engineer"; postings must be remote in the US
+(Cherry also hires engineers in Istanbul).
 
 ### Companies that can't be scanned
 
