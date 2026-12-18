@@ -99,7 +99,7 @@ Each plugin keeps its filters in a `Criteria` value at the top of its main file 
 
 Every plugin's `TitleExcludes` skips frontend, mobile app and contract roles: titles containing
 Frontend / Front-End / Front End, Android / iOS / Mobile, or Contract / Contractor (whole words).
-New plugins should do the same.
+New plugins should do the same. Most also exclude Staff; Stripe doesn't (see below).
 
 ### Adding a plugin
 
@@ -248,6 +248,31 @@ description. robots.txt allows these pages (it disallows only `/api/` and a few 
 don't say when a posting went up, so Cherry jobs have no posted date, and Cherry doesn't list pay.
 Titles follow the usual rules, plus "Mid-Level Software Engineer"; postings must be remote in the US
 (Cherry also hires engineers in Istanbul).
+
+### Stripe
+
+Stripe's careers site (`stripe.com/careers/search`) also lists Bridge and Privy roles. Its search page
+loads results 20 at a time from a private search service, so the plugin gets the full list of open
+postings from Stripe's public Greenhouse board (`stripe`) in one request. Greenhouse's location text
+is free-form ("N/A", or "Seattle" for a remote role), so each posting whose title passes is checked on
+its own stripe.com page (`/careers/listing/<slug>/<id>`; a wrong slug redirects to the right one).
+That page embeds the posting's locations, employment type, description, posted date and US base
+salary range in `__NAUTILUS_HYDRATION_DATA__`, a script tag in the "seroval" format that
+`stripe/hydration.go` decodes. That's about 55 page requests a scan, roughly a minute.
+
+Postings must list "Remote in United States" and be "Full time". Roles that stripe.com says are "no
+longer open" but Greenhouse still lists are expired too. Stripe often leaves the level out of titles,
+so unlike other plugins Staff titles are kept, and `MaxYearsRequired` is 10 because Staff roles ask for
+10+ years.
+
+### Affirm
+
+Affirm's careers page uses Greenhouse (board `affirm`). Affirm is remote-first and posts each role
+once per country, so the location field ("Remote US", "Remote Canada", "Remote Poland") decides; the
+offices list every country a role is open in. Senior and Software Engineer II titles are kept;
+Software Engineer I and Early Career roles aren't. Postings give two US base pay ranges, and both
+are saved: "$173,000 – $233,000 (CA, WA, NY, NJ, CT: $195,000 – $255,000)", where the first is
+for all other states.
 
 ### Companies that can't be scanned
 

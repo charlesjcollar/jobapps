@@ -145,10 +145,16 @@ func SalaryRange(text string) string {
 		lo, okLo := money(m[1], m[2])
 		hi, okHi := money(m[3], m[4])
 		if okLo && okHi && lo >= 1000 && hi >= lo {
-			return "$" + commas(lo) + " – $" + commas(hi)
+			return DollarRange(lo, hi)
 		}
 	}
 	return ""
+}
+
+// DollarRange formats a salary range the way SalaryRange does: "$150,000 –
+// $190,000".
+func DollarRange(lo, hi int) string {
+	return "$" + commas(lo) + " – $" + commas(hi)
 }
 
 func money(digits, k string) (int, bool) {

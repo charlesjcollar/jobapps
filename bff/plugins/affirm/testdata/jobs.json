@@ -1,0 +1,216 @@
+{
+  "jobs": [
+    {
+      "id": 9800001,
+      "title": "Senior Software Engineer, Backend (Example Ledger) ",
+      "location": {
+        "name": "Remote US"
+      },
+      "first_published": "2026-11-17T10:00:00-05:00",
+      "updated_at": "2026-11-17T10:00:00-05:00",
+      "offices": [
+        {
+          "id": 0,
+          "name": "Remote Canada",
+          "location": null
+        },
+        {
+          "id": 1,
+          "name": "Remote US",
+          "location": null
+        }
+      ],
+      "metadata": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Example Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Build example services.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;You have 4+ years of experience designing and developing systems&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;USA base pay range (CA, WA, NY, NJ, CT) per year: $ 190,000&amp;nbsp;-&amp;nbsp;250,000&lt;/p&gt;&lt;p&gt;USA base pay range (all other U.S. states) per year: $170,000-230,000&lt;/p&gt;",
+      "absolute_url": "https://job-boards.greenhouse.io/affirm/jobs/9800001"
+    },
+    {
+      "id": 9800002,
+      "title": "Software Engineer II, Fullstack (Example Labs)",
+      "location": {
+        "name": "Remote US; San Francisco, California, United States"
+      },
+      "first_published": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "offices": [
+        {
+          "id": 0,
+          "name": "Remote US",
+          "location": null
+        }
+      ],
+      "metadata": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Example Engineering"
+        }
+      ],
+      "content": "&lt;ul&gt;&lt;li&gt;2+ years of experience as a software engineer&lt;/li&gt;&lt;/ul&gt;"
+    },
+    {
+      "id": 9800003,
+      "title": "Senior Software Engineer, Backend (Example Ledger)",
+      "location": {
+        "name": "Remote Canada"
+      },
+      "first_published": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "offices": [
+        {
+          "id": 0,
+          "name": "Remote Canada",
+          "location": null
+        },
+        {
+          "id": 1,
+          "name": "Remote US",
+          "location": null
+        }
+      ],
+      "metadata": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Example Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;4+ years of experience.&lt;/p&gt;",
+      "absolute_url": "https://job-boards.greenhouse.io/affirm/jobs/9800003"
+    },
+    {
+      "id": 9800004,
+      "title": "Software Engineer I, Backend",
+      "location": {
+        "name": "Remote US"
+      },
+      "first_published": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "offices": [
+        {
+          "id": 0,
+          "name": "Remote US",
+          "location": null
+        }
+      ],
+      "metadata": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Example Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Example.&lt;/p&gt;",
+      "absolute_url": "https://job-boards.greenhouse.io/affirm/jobs/9800004"
+    },
+    {
+      "id": 9800005,
+      "title": "Staff Software Engineer, Backend (Example)",
+      "location": {
+        "name": "Remote US"
+      },
+      "first_published": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "offices": [
+        {
+          "id": 0,
+          "name": "Remote US",
+          "location": null
+        }
+      ],
+      "metadata": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Example Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;8+ years of experience.&lt;/p&gt;",
+      "absolute_url": "https://job-boards.greenhouse.io/affirm/jobs/9800005"
+    },
+    {
+      "id": 9800006,
+      "title": "Senior Software Engineer, Frontend (Example)",
+      "location": {
+        "name": "Remote US"
+      },
+      "first_published": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "offices": [
+        {
+          "id": 0,
+          "name": "Remote US",
+          "location": null
+        }
+      ],
+      "metadata": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Example Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Example.&lt;/p&gt;",
+      "absolute_url": "https://job-boards.greenhouse.io/affirm/jobs/9800006"
+    },
+    {
+      "id": 9800007,
+      "title": "Senior Software Engineer, Backend (Example Storage)",
+      "location": {
+        "name": "Remote US"
+      },
+      "first_published": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "offices": [
+        {
+          "id": 0,
+          "name": "Remote US",
+          "location": null
+        }
+      ],
+      "metadata": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Example Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;You have 8+ years of experience as a software engineer.&lt;/p&gt;",
+      "absolute_url": "https://job-boards.greenhouse.io/affirm/jobs/9800007"
+    },
+    {
+      "id": 9800008,
+      "title": "Senior Machine Learning Engineer (Example)",
+      "location": {
+        "name": "Remote US"
+      },
+      "first_published": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "offices": [
+        {
+          "id": 0,
+          "name": "Remote US",
+          "location": null
+        }
+      ],
+      "metadata": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Example Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Example.&lt;/p&gt;",
+      "absolute_url": "https://job-boards.greenhouse.io/affirm/jobs/9800008"
+    }
+  ],
+  "meta": {
+    "total": 8
+  }
+}

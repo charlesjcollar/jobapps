@@ -1,0 +1,133 @@
+{
+  "jobs": [
+    {
+      "id": 9700001,
+      "title": "Software Engineer, Example Payments",
+      "absolute_url": "https://example.com/jobs/search?gh_jid=9700001",
+      "location": {
+        "name": "US-Remote, Seattle"
+      },
+      "first_published": "2026-09-01T10:00:00-04:00",
+      "updated_at": "2026-09-01T10:00:00-04:00",
+      "metadata": [],
+      "offices": [],
+      "departments": [],
+      "content": "&lt;p&gt;Example description.&lt;/p&gt;"
+    },
+    {
+      "id": 9700002,
+      "title": "Staff Software Engineer, Example Infrastructure",
+      "absolute_url": "https://example.com/jobs/search?gh_jid=9700002",
+      "location": {
+        "name": "N/A"
+      },
+      "first_published": "2026-09-01T10:00:00-04:00",
+      "updated_at": "2026-09-01T10:00:00-04:00",
+      "metadata": [],
+      "offices": [],
+      "departments": [],
+      "content": "&lt;p&gt;Example description.&lt;/p&gt;"
+    },
+    {
+      "id": 9700003,
+      "title": "Senior Backend Engineer, Example Ledger",
+      "absolute_url": "https://example.com/jobs/search?gh_jid=9700003",
+      "location": {
+        "name": "Remote"
+      },
+      "first_published": "2026-09-01T10:00:00-04:00",
+      "updated_at": "2026-09-01T10:00:00-04:00",
+      "metadata": [],
+      "offices": [],
+      "departments": [],
+      "content": "&lt;p&gt;Example description.&lt;/p&gt;"
+    },
+    {
+      "id": 9700004,
+      "title": "Software Engineer, Example Tools",
+      "absolute_url": "https://example.com/jobs/search?gh_jid=9700004",
+      "location": {
+        "name": "Seattle"
+      },
+      "first_published": "2026-09-01T10:00:00-04:00",
+      "updated_at": "2026-09-01T10:00:00-04:00",
+      "metadata": [],
+      "offices": [],
+      "departments": [],
+      "content": "&lt;p&gt;Example description.&lt;/p&gt;"
+    },
+    {
+      "id": 9700005,
+      "title": "Software Engineer, Intern",
+      "absolute_url": "https://example.com/jobs/search?gh_jid=9700005",
+      "location": {
+        "name": "SF"
+      },
+      "first_published": "2026-09-01T10:00:00-04:00",
+      "updated_at": "2026-09-01T10:00:00-04:00",
+      "metadata": [],
+      "offices": [],
+      "departments": [],
+      "content": "&lt;p&gt;Example description.&lt;/p&gt;"
+    },
+    {
+      "id": 9700006,
+      "title": "Software Engineer, Example Fixed Term",
+      "absolute_url": "https://example.com/jobs/search?gh_jid=9700006",
+      "location": {
+        "name": "US-Remote"
+      },
+      "first_published": "2026-09-01T10:00:00-04:00",
+      "updated_at": "2026-09-01T10:00:00-04:00",
+      "metadata": [],
+      "offices": [],
+      "departments": [],
+      "content": "&lt;p&gt;Example description.&lt;/p&gt;"
+    },
+    {
+      "id": 9700007,
+      "title": "Product Designer, Example",
+      "absolute_url": "https://example.com/jobs/search?gh_jid=9700007",
+      "location": {
+        "name": "US-Remote"
+      },
+      "first_published": "2026-09-01T10:00:00-04:00",
+      "updated_at": "2026-09-01T10:00:00-04:00",
+      "metadata": [],
+      "offices": [],
+      "departments": [],
+      "content": "&lt;p&gt;Example description.&lt;/p&gt;"
+    },
+    {
+      "id": 9700008,
+      "title": "Full Stack Engineer, Example Hidden",
+      "absolute_url": "https://example.com/jobs/search?gh_jid=9700008",
+      "location": {
+        "name": "na"
+      },
+      "first_published": "2026-09-01T10:00:00-04:00",
+      "updated_at": "2026-09-01T10:00:00-04:00",
+      "metadata": [],
+      "offices": [],
+      "departments": [],
+      "content": "&lt;p&gt;Example description.&lt;/p&gt;"
+    },
+    {
+      "id": 9700009,
+      "title": "Software Engineer, Example Closed",
+      "absolute_url": "https://example.com/jobs/search?gh_jid=9700009",
+      "location": {
+        "name": "US-Remote"
+      },
+      "first_published": "2026-09-01T10:00:00-04:00",
+      "updated_at": "2026-09-01T10:00:00-04:00",
+      "metadata": [],
+      "offices": [],
+      "departments": [],
+      "content": "&lt;p&gt;Example description.&lt;/p&gt;"
+    }
+  ],
+  "meta": {
+    "total": 9
+  }
+}

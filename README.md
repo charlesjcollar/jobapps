@@ -56,7 +56,7 @@ already saved are skipped, so a rescan never overwrites your edits.
   against the live site and prints what it keeps and why it rejected the rest, without touching the
   database.
 
-Current plugins: Netflix, Airbnb, Alpaca, Monarch Money, Block (including Cash App, Square and Afterpay), Upstart, Okta, Wikimedia Foundation, Tekmetric, Avaya, Cherry.
+Current plugins: Netflix, Airbnb, Alpaca, Monarch Money, Block (including Cash App, Square and Afterpay), Upstart, Okta, Wikimedia Foundation, Tekmetric, Avaya, Cherry, Stripe (including Bridge and Privy), Affirm.
 
 > [!NOTE]
 > **The plugins are tuned to my own job history and preferences**: which companies are included,
@@ -68,7 +68,7 @@ See [`bff/README.md`](bff/README.md#plugins) for how to write, test, change, and
 
 ## Status
 
-Done: database, frontend, bff, scan orchestration, company plugins (Netflix, Airbnb, Alpaca, Monarch Money, Block, Upstart, Okta, Wikimedia Foundation, Tekmetric, Avaya, Cherry). Next:
+Done: database, frontend, bff, scan orchestration, company plugins (Netflix, Airbnb, Alpaca, Monarch Money, Block, Upstart, Okta, Wikimedia Foundation, Tekmetric, Avaya, Cherry, Stripe, Affirm). Next:
 more company plugins.
 
 ## Getting started
