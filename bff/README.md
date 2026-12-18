@@ -274,6 +274,15 @@ Software Engineer I and Early Career roles aren't. Postings give two US base pay
 are saved: "$173,000 – $233,000 (CA, WA, NY, NJ, CT: $195,000 – $255,000)", where the first is
 for all other states.
 
+### Figma
+
+Figma's careers page uses Greenhouse (board `figma`). Titles leave the level out ("Software Engineer -
+Distributed Systems") and one posting hires across levels, so its pay range is wide ("$153,000 –
+$376,000"). Locations name the hubs, but most US roles can also be held remotely: the location ends in
+"United States" ("San Francisco, CA • New York, NY • United States"), and the description says "can be
+held from one of our US hubs or remotely in the United States". A posting is kept if either says so,
+including roles remote only within a US time zone ("remotely within the Eastern US time zone").
+
 ### Companies that can't be scanned
 
 - **Indeed** (checked 2026-11). Indeed lists its own jobs only on its own site

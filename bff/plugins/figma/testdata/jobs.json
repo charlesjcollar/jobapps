@@ -1,0 +1,182 @@
+{
+  "jobs": [
+    {
+      "id": 9900001,
+      "title": "Software Engineer - Example Platform",
+      "absolute_url": "https://boards.greenhouse.io/figma/jobs/9900001?gh_jid=9900001",
+      "location": {
+        "name": "San Francisco, CA \u2022 New York, NY \u2022 United States"
+      },
+      "first_published": "2026-11-06T10:00:00-05:00",
+      "updated_at": "2026-11-06T10:00:00-05:00",
+      "metadata": null,
+      "offices": [
+        {
+          "id": 1,
+          "name": "US",
+          "location": null
+        }
+      ],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Example Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;This is a full time role that can be held from one of our US hubs or remotely in the United States.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;5+ years of professional software engineering experience&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Annual Base Salary Range:&lt;/p&gt;&lt;p&gt;$150,000 &amp;mdash; $350,000 USD&lt;/p&gt;"
+    },
+    {
+      "id": 9900002,
+      "title": "Software Engineer - Example Editor",
+      "absolute_url": "https://boards.greenhouse.io/figma/jobs/9900002?gh_jid=9900002",
+      "location": {
+        "name": "New York, NY"
+      },
+      "first_published": "2026-11-06T10:00:00-05:00",
+      "updated_at": "2026-11-06T10:00:00-05:00",
+      "metadata": null,
+      "offices": [
+        {
+          "id": 1,
+          "name": "US",
+          "location": null
+        }
+      ],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Example Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;This is a full-time role that can be held from our New York hub or remotely within the Eastern US time zone.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;4+ years of experience&lt;/li&gt;&lt;/ul&gt;"
+    },
+    {
+      "id": 9900003,
+      "title": "Software Engineer - Example Tools",
+      "absolute_url": "https://boards.greenhouse.io/figma/jobs/9900003?gh_jid=9900003",
+      "location": {
+        "name": "San Francisco, CA \u2022 New York, NY"
+      },
+      "first_published": "2026-11-06T10:00:00-05:00",
+      "updated_at": "2026-11-06T10:00:00-05:00",
+      "metadata": null,
+      "offices": [
+        {
+          "id": 1,
+          "name": "US",
+          "location": null
+        }
+      ],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Example Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;This is a full time role in our San Francisco or New York hub.&lt;/p&gt;"
+    },
+    {
+      "id": 9900004,
+      "title": "Software Engineer - Example (London, United Kingdom)",
+      "absolute_url": "https://boards.greenhouse.io/figma/jobs/9900004?gh_jid=9900004",
+      "location": {
+        "name": "London, England"
+      },
+      "first_published": "2026-11-06T10:00:00-05:00",
+      "updated_at": "2026-11-06T10:00:00-05:00",
+      "metadata": null,
+      "offices": [
+        {
+          "id": 1,
+          "name": "US",
+          "location": null
+        }
+      ],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Example Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;This is a full time role that can be held from our London hub or remotely in the UK.&lt;/p&gt;"
+    },
+    {
+      "id": 9900005,
+      "title": "Software Engineer - Example Storage",
+      "absolute_url": "https://boards.greenhouse.io/figma/jobs/9900005?gh_jid=9900005",
+      "location": {
+        "name": "San Francisco, CA \u2022 New York, NY \u2022 United States"
+      },
+      "first_published": "2026-11-06T10:00:00-05:00",
+      "updated_at": "2026-11-06T10:00:00-05:00",
+      "metadata": null,
+      "offices": [
+        {
+          "id": 1,
+          "name": "US",
+          "location": null
+        }
+      ],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Example Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;This is a full time role that can be held from one of our US hubs or remotely in the United States.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;8+ years of software engineering experience&lt;/li&gt;&lt;/ul&gt;"
+    },
+    {
+      "id": 9900006,
+      "title": "Software Engineer Intern (Summer 2027)",
+      "absolute_url": "https://boards.greenhouse.io/figma/jobs/9900006?gh_jid=9900006",
+      "location": {
+        "name": "San Francisco, CA \u2022 New York, NY"
+      },
+      "first_published": "2026-11-06T10:00:00-05:00",
+      "updated_at": "2026-11-06T10:00:00-05:00",
+      "metadata": null,
+      "offices": [
+        {
+          "id": 1,
+          "name": "US",
+          "location": null
+        }
+      ],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Example Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;This is a full time role that can be held from one of our US hubs or remotely in the United States.&lt;/p&gt;"
+    },
+    {
+      "id": 9900007,
+      "title": "Manager, Software Engineering - Example",
+      "absolute_url": "https://boards.greenhouse.io/figma/jobs/9900007?gh_jid=9900007",
+      "location": {
+        "name": "San Francisco, CA \u2022 New York, NY \u2022 United States"
+      },
+      "first_published": "2026-11-06T10:00:00-05:00",
+      "updated_at": "2026-11-06T10:00:00-05:00",
+      "metadata": null,
+      "offices": [
+        {
+          "id": 1,
+          "name": "US",
+          "location": null
+        }
+      ],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Example Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;This is a full time role that can be held from one of our US hubs or remotely in the United States.&lt;/p&gt;"
+    }
+  ],
+  "meta": {
+    "total": 7
+  }
+}
