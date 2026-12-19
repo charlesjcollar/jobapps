@@ -1,0 +1,234 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "title": "Full-Stack Engineer (Backend Leaning)",
+      "department": "Engineering & Product",
+      "team": "Example",
+      "employmentType": "FullTime",
+      "location": "United Kingdom",
+      "secondaryLocations": [
+        {
+          "location": "Dublin",
+          "address": null
+        },
+        {
+          "location": "Poland",
+          "address": null
+        }
+      ],
+      "publishedAt": "2026-11-02T10:00:00.000+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ExampleCo/00000000-0000-4000-8000-000000000001",
+      "applyUrl": "",
+      "descriptionHtml": "<p>ABOUT EXAMPLE<br>Example Co is a made-up company.<br><br>HOW WE WORK<br>- Global team: We prioritize your talent, not your location.<br><br>WHAT WE OFFER<br>- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island<br><br>ABOUT THE ROLE<br>Build example services.<br><br>REQUIREMENTS<br>- Expertise in Python.<br><br>LOCATION<br>This role is remote and can be executed globally. If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw.<br><br>#LI-Remote<br><br>We are an equal opportunity employer.<br></p>",
+      "descriptionPlain": "ABOUT EXAMPLE\nExample Co is a made-up company.\n\nHOW WE WORK\n- Global team: We prioritize your talent, not your location.\n\nWHAT WE OFFER\n- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island\n\nABOUT THE ROLE\nBuild example services.\n\nREQUIREMENTS\n- Expertise in Python.\n\nLOCATION\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw.\n\n#LI-Remote\n\nWe are an equal opportunity employer.\n",
+      "compensation": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "title": "Full-Stack Engineer - Example Music",
+      "department": "Engineering & Product",
+      "team": "Example",
+      "employmentType": "FullTime",
+      "location": "Remote",
+      "secondaryLocations": [
+        {
+          "location": "Denmark",
+          "address": null
+        },
+        {
+          "location": "United Kingdom",
+          "address": null
+        }
+      ],
+      "publishedAt": "2026-11-02T10:00:00.000+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ExampleCo/00000000-0000-4000-8000-000000000002",
+      "applyUrl": "",
+      "descriptionHtml": "<p>ABOUT EXAMPLE<br>Example Co is a made-up company.<br><br>HOW WE WORK<br>- Global team: We prioritize your talent, not your location.<br><br>WHAT WE OFFER<br>- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island<br><br>ABOUT THE ROLE<br>Build example services.<br><br>REQUIREMENTS<br>- Expertise in Python.<br><br>Location<br>This role is remote-first, so it can be executed from anywhere in Europe and the US East Coast, with the ability to operate in GMT-5 to GMT+1 timezones required.<br><br>#LI-Remote<br><br>We are an equal opportunity employer.<br></p>",
+      "descriptionPlain": "ABOUT EXAMPLE\nExample Co is a made-up company.\n\nHOW WE WORK\n- Global team: We prioritize your talent, not your location.\n\nWHAT WE OFFER\n- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island\n\nABOUT THE ROLE\nBuild example services.\n\nREQUIREMENTS\n- Expertise in Python.\n\nLocation\nThis role is remote-first, so it can be executed from anywhere in Europe and the US East Coast, with the ability to operate in GMT-5 to GMT+1 timezones required.\n\n#LI-Remote\n\nWe are an equal opportunity employer.\n",
+      "compensation": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "title": "Full-Stack Engineer - Example Poland",
+      "department": "Engineering & Product",
+      "team": "Example",
+      "employmentType": "FullTime",
+      "location": "Poland",
+      "secondaryLocations": [
+        {
+          "location": "Warsaw",
+          "address": null
+        }
+      ],
+      "publishedAt": "2026-11-02T10:00:00.000+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ExampleCo/00000000-0000-4000-8000-000000000003",
+      "applyUrl": "",
+      "descriptionHtml": "<p>ABOUT EXAMPLE<br>Example Co is a made-up company.<br><br>HOW WE WORK<br>- Global team: We prioritize your talent, not your location.<br><br>WHAT WE OFFER<br>- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island<br><br>ABOUT THE ROLE<br>Build example services.<br><br>REQUIREMENTS<br>- Expertise in Python.<br><br>LOCATION<br>This role is remote and can be executed in any location in Poland. If you prefer, you can work from our office in New York.<br><br>#LI-Remote<br><br>We are an equal opportunity employer.<br></p>",
+      "descriptionPlain": "ABOUT EXAMPLE\nExample Co is a made-up company.\n\nHOW WE WORK\n- Global team: We prioritize your talent, not your location.\n\nWHAT WE OFFER\n- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island\n\nABOUT THE ROLE\nBuild example services.\n\nREQUIREMENTS\n- Expertise in Python.\n\nLOCATION\nThis role is remote and can be executed in any location in Poland. If you prefer, you can work from our office in New York.\n\n#LI-Remote\n\nWe are an equal opportunity employer.\n",
+      "compensation": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "title": "Full-Stack Engineer (Front-End Leaning)",
+      "department": "Engineering & Product",
+      "team": "Example",
+      "employmentType": "FullTime",
+      "location": "Remote",
+      "secondaryLocations": [
+        {
+          "location": "United States",
+          "address": null
+        }
+      ],
+      "publishedAt": "2026-11-02T10:00:00.000+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ExampleCo/00000000-0000-4000-8000-000000000004",
+      "applyUrl": "",
+      "descriptionHtml": "<p>ABOUT EXAMPLE<br>Example Co is a made-up company.<br><br>HOW WE WORK<br>- Global team: We prioritize your talent, not your location.<br><br>WHAT WE OFFER<br>- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island<br><br>ABOUT THE ROLE<br>Build example services.<br><br>REQUIREMENTS<br>- Expertise in Python.<br><br>LOCATION<br>This role is remote and can be executed globally.<br><br>#LI-Remote<br><br>We are an equal opportunity employer.<br></p>",
+      "descriptionPlain": "ABOUT EXAMPLE\nExample Co is a made-up company.\n\nHOW WE WORK\n- Global team: We prioritize your talent, not your location.\n\nWHAT WE OFFER\n- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island\n\nABOUT THE ROLE\nBuild example services.\n\nREQUIREMENTS\n- Expertise in Python.\n\nLOCATION\nThis role is remote and can be executed globally.\n\n#LI-Remote\n\nWe are an equal opportunity employer.\n",
+      "compensation": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "title": "Backend Engineer - Example Hub",
+      "department": "Engineering & Product",
+      "team": "Example",
+      "employmentType": "FullTime",
+      "location": "New York",
+      "secondaryLocations": [],
+      "publishedAt": "2026-11-02T10:00:00.000+00:00",
+      "isListed": true,
+      "isRemote": false,
+      "workplaceType": "OnSite",
+      "address": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ExampleCo/00000000-0000-4000-8000-000000000005",
+      "applyUrl": "",
+      "descriptionHtml": "<p>ABOUT EXAMPLE<br>Example Co is a made-up company.<br><br>HOW WE WORK<br>- Global team: We prioritize your talent, not your location.<br><br>WHAT WE OFFER<br>- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island<br><br>ABOUT THE ROLE<br>Build example services.<br><br>REQUIREMENTS<br>- Expertise in Python.<br><br>LOCATION<br>This role is based in our New York office.<br><br>#LI-Remote<br><br>We are an equal opportunity employer.<br></p>",
+      "descriptionPlain": "ABOUT EXAMPLE\nExample Co is a made-up company.\n\nHOW WE WORK\n- Global team: We prioritize your talent, not your location.\n\nWHAT WE OFFER\n- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island\n\nABOUT THE ROLE\nBuild example services.\n\nREQUIREMENTS\n- Expertise in Python.\n\nLOCATION\nThis role is based in our New York office.\n\n#LI-Remote\n\nWe are an equal opportunity employer.\n",
+      "compensation": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "title": "Software Engineer - Example Part Time",
+      "department": "Engineering & Product",
+      "team": "Example",
+      "employmentType": "PartTime",
+      "location": "United States",
+      "secondaryLocations": [],
+      "publishedAt": "2026-11-02T10:00:00.000+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ExampleCo/00000000-0000-4000-8000-000000000006",
+      "applyUrl": "",
+      "descriptionHtml": "<p>ABOUT EXAMPLE<br>Example Co is a made-up company.<br><br>HOW WE WORK<br>- Global team: We prioritize your talent, not your location.<br><br>WHAT WE OFFER<br>- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island<br><br>ABOUT THE ROLE<br>Build example services.<br><br>REQUIREMENTS<br>- Expertise in Python.<br><br>LOCATION<br>This role is remote and can be executed globally.<br><br>#LI-Remote<br><br>We are an equal opportunity employer.<br></p>",
+      "descriptionPlain": "ABOUT EXAMPLE\nExample Co is a made-up company.\n\nHOW WE WORK\n- Global team: We prioritize your talent, not your location.\n\nWHAT WE OFFER\n- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island\n\nABOUT THE ROLE\nBuild example services.\n\nREQUIREMENTS\n- Expertise in Python.\n\nLOCATION\nThis role is remote and can be executed globally.\n\n#LI-Remote\n\nWe are an equal opportunity employer.\n",
+      "compensation": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000007",
+      "title": "Software Engineer - Example Senior",
+      "department": "Engineering & Product",
+      "team": "Example",
+      "employmentType": "FullTime",
+      "location": "Remote",
+      "secondaryLocations": [
+        {
+          "location": "United States",
+          "address": null
+        }
+      ],
+      "publishedAt": "2026-11-02T10:00:00.000+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ExampleCo/00000000-0000-4000-8000-000000000007",
+      "applyUrl": "",
+      "descriptionHtml": "<p>ABOUT EXAMPLE<br>Example Co is a made-up company.<br><br>HOW WE WORK<br>- Global team: We prioritize your talent, not your location.<br><br>WHAT WE OFFER<br>- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island<br><br>ABOUT THE ROLE<br>Build example services.<br><br>REQUIREMENTS<br>- Expertise in Python.<br>- 8+ years of software engineering experience<br><br>LOCATION<br>This role is remote and can be executed globally.<br><br>#LI-Remote<br><br>We are an equal opportunity employer.<br></p>",
+      "descriptionPlain": "ABOUT EXAMPLE\nExample Co is a made-up company.\n\nHOW WE WORK\n- Global team: We prioritize your talent, not your location.\n\nWHAT WE OFFER\n- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island\n\nABOUT THE ROLE\nBuild example services.\n\nREQUIREMENTS\n- Expertise in Python.\n- 8+ years of software engineering experience\n\nLOCATION\nThis role is remote and can be executed globally.\n\n#LI-Remote\n\nWe are an equal opportunity employer.\n",
+      "compensation": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000008",
+      "title": "Forward Deployed Engineer - Software Engineer - USA",
+      "department": "Engineering & Product",
+      "team": "Example",
+      "employmentType": "FullTime",
+      "location": "San Francisco",
+      "secondaryLocations": [
+        {
+          "location": "United States",
+          "address": null
+        }
+      ],
+      "publishedAt": "2026-11-02T10:00:00.000+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ExampleCo/00000000-0000-4000-8000-000000000008",
+      "applyUrl": "",
+      "descriptionHtml": "<p>ABOUT EXAMPLE<br>Example Co is a made-up company.<br><br>HOW WE WORK<br>- Global team: We prioritize your talent, not your location.<br><br>WHAT WE OFFER<br>- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island<br><br>ABOUT THE ROLE<br>Build example services.<br><br>REQUIREMENTS<br>- Expertise in Python.<br><br>LOCATION<br>This role is remote-first, so it can be executed from anywhere in the United States.<br><br>#LI-Remote<br><br>We are an equal opportunity employer.<br></p>",
+      "descriptionPlain": "ABOUT EXAMPLE\nExample Co is a made-up company.\n\nHOW WE WORK\n- Global team: We prioritize your talent, not your location.\n\nWHAT WE OFFER\n- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island\n\nABOUT THE ROLE\nBuild example services.\n\nREQUIREMENTS\n- Expertise in Python.\n\nLOCATION\nThis role is remote-first, so it can be executed from anywhere in the United States.\n\n#LI-Remote\n\nWe are an equal opportunity employer.\n",
+      "compensation": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000009",
+      "title": "Software Engineer - Example Paid",
+      "department": "Engineering & Product",
+      "team": "Example",
+      "employmentType": "FullTime",
+      "location": "Remote",
+      "secondaryLocations": [
+        {
+          "location": "United States",
+          "address": null
+        },
+        {
+          "location": "New York",
+          "address": null
+        }
+      ],
+      "publishedAt": "2026-11-02T10:00:00.000+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": null,
+      "jobUrl": "https://jobs.ashbyhq.com/ExampleCo/00000000-0000-4000-8000-000000000009",
+      "applyUrl": "",
+      "descriptionHtml": "<p>ABOUT EXAMPLE<br>Example Co is a made-up company.<br><br>HOW WE WORK<br>- Global team: We prioritize your talent, not your location.<br><br>WHAT WE OFFER<br>- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island<br><br>ABOUT THE ROLE<br>Build example services.<br><br>REQUIREMENTS<br>- Expertise in Python.<br><br>Location: This role is remote-first, so it can be executed from anywhere in the United States.<br><br>#LI-Remote<br><br>We are an equal opportunity employer.<br></p>",
+      "descriptionPlain": "ABOUT EXAMPLE\nExample Co is a made-up company.\n\nHOW WE WORK\n- Global team: We prioritize your talent, not your location.\n\nWHAT WE OFFER\n- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Example Island\n\nABOUT THE ROLE\nBuild example services.\n\nREQUIREMENTS\n- Expertise in Python.\n\nLocation: This role is remote-first, so it can be executed from anywhere in the United States.\n\n#LI-Remote\n\nWe are an equal opportunity employer.\n",
+      "compensation": {
+        "compensationTierSummary": "$150K \u2013 $200K",
+        "summaryComponents": [
+          {
+            "compensationType": "Salary",
+            "interval": "1 YEAR",
+            "currencyCode": "USD",
+            "minValue": 150000,
+            "maxValue": 200000
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -283,6 +283,17 @@ $376,000"). Locations name the hubs, but most US roles can also be held remotely
 held from one of our US hubs or remotely in the United States". A posting is kept if either says so,
 including roles remote only within a US time zone ("remotely within the Eastern US time zone").
 
+### ElevenLabs
+
+ElevenLabs' careers page uses Ashby's posting API (board `elevenlabs`). It doesn't use levels ("We don't
+have job titles"), so titles are plain ("Full-Stack Engineer (Backend Leaning)"), and postings don't
+list pay. Nearly every posting is marked Remote, and its location fields list only a sample of
+countries. The description's Location section says where the role can really be held, and it can be
+wider: "can be executed globally", "anywhere in the United States", "anywhere in Europe and the US
+East Coast", "any location in Poland". A posting is kept if a location field names a US place, or the
+Location section names the US or says it's open worldwide; sentences about offices don't count. The
+saved location is that section's first sentence.
+
 ### Companies that can't be scanned
 
 - **Indeed** (checked 2026-11). Indeed lists its own jobs only on its own site
