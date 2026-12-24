@@ -67,6 +67,7 @@ plugins/
     greenhouse/        client for Greenhouse job boards (one request returns every posting)
     ashby/             client for Ashby job boards (one request, includes structured pay; or the
                        hosted pages, for boards with the API turned off)
+    workable/          client for Workable job boards (one request returns every posting)
     successfactors/    client for SAP SuccessFactors career sites (HTML search and posting pages)
     jobtext/           HTML to text, years-of-experience and salary parsing, US place names
   netflix/             one folder per company
@@ -293,6 +294,38 @@ wider: "can be executed globally", "anywhere in the United States", "anywhere in
 East Coast", "any location in Poland". A posting is kept if a location field names a US place, or the
 Location section names the US or says it's open worldwide; sentences about offices don't count. The
 saved location is that section's first sentence.
+
+### CircleCI
+
+CircleCI's careers page uses Greenhouse (board `circleci`). Most roles are remote, and the location
+field lists the choices as free text in several styles: "Canada (Remote), United States (Remote)",
+"Remote, US OR Remote, Canada", "Remote (USA)", "Remote; Remote United States". A posting is kept if one
+choice (split on "OR" or ";") says Remote and names the US; office roles just name a city ("San
+Francisco"). Pay is listed per country and, in the US, per metro zone ("US SF Bay Area (Metro Zone 3)",
+"US Metro Zone 2", "US General"); the saved salary spans the US zones ("$165,000 – $255,000"). The
+first range in the text is often the Canadian one in CAD, so the generic salary parser isn't used.
+
+### Bantyr
+
+Bantyr's careers page (`bantyr.io/careers`) is an app that reads Bantyr's own API: one request lists
+every open role (id and title only), then one request per role whose title passes returns its
+description and qualifications. Titles put the focus first ("Payment Processing Software Engineer",
+"Founding Senior Backend Engineer", "API Engineer"), so the title only has to *contain* an allowed role.
+Most descriptions end in a terms line, "Remote · Full-time or part-time · $150,000–$200,000 per year
+for full-time"; it must say Remote and offer full time. Some postings have no terms line and say nothing
+about where the role is held; those are kept, with no location. Qualifications state years without the
+word "experience" ("4+ years building backend systems"), so years are read from each qualification
+(skipping "Nice to have" ones). Postings have no posted date.
+
+### Facet
+
+Facet's careers page (`facet.com/careers`) blocks automated requests, but its roles come from Workable
+(account `facetwealth`, `apply.workable.com/facetwealth`), and Workable's public widget API returns
+every posting with its description in one request. Facet hires remotely across the US: postings are
+marked remote and list "United States". A posting is kept if it's marked remote, one of its locations
+is in the US, and it's full time (kept when the employment type is blank). Pay comes from the
+description ("$110,000 - $130,000 base salary + bonus"). (An older Ashby board named `facet` is
+empty.)
 
 ### Companies that can't be scanned
 

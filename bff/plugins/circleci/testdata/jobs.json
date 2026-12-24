@@ -1,0 +1,102 @@
+{
+  "jobs": [
+    {
+      "id": 9900001,
+      "title": "Senior Software Engineer, Example",
+      "absolute_url": "http://www.example.com/careers/jobs/9900001/?gh_jid=9900001",
+      "location": {
+        "name": "Canada (Remote), United States (Remote), United Kingdom (Remote) Example City, Mexico - Hybrid"
+      },
+      "first_published": "2026-11-06T10:00:00-05:00",
+      "updated_at": "2026-11-06T10:00:00-05:00",
+      "metadata": null,
+      "offices": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Example Co builds example tools.&lt;/p&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;5+ years building and operating production backend systems&lt;/li&gt;&lt;/ul&gt;&lt;div class=\"content-pay-transparency\"&gt;&lt;div class=\"pay-input\"&gt;&lt;div class=\"title\"&gt;Canada Base Pay Range&lt;/div&gt;&lt;div class=\"pay-range\"&gt;&lt;span&gt;$150,000&lt;/span&gt;&lt;span class=\"divider\"&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$200,000 CAD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=\"pay-input\"&gt;&lt;div class=\"title\"&gt;United Kingdom Base Pay Range&lt;/div&gt;&lt;div class=\"pay-range\"&gt;&lt;span&gt;£90,000&lt;/span&gt;&lt;span class=\"divider\"&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;£120,000 GBP&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=\"pay-input\"&gt;&lt;div class=\"description\"&gt;&lt;p&gt;Expected salary range for the example metro area.&lt;/p&gt;&lt;/div&gt;&lt;div class=\"title\"&gt;US SF Bay Area (Metro Zone 3)&lt;/div&gt;&lt;div class=\"pay-range\"&gt;&lt;span&gt;$180,000&lt;/span&gt;&lt;span class=\"divider\"&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$250,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=\"pay-input\"&gt;&lt;div class=\"description\"&gt;&lt;p&gt;Expected salary range for other example metro areas.&lt;/p&gt;&lt;/div&gt;&lt;div class=\"title\"&gt;US Metro Zone 2&lt;/div&gt;&lt;div class=\"pay-range\"&gt;&lt;span&gt;$170,000&lt;/span&gt;&lt;span class=\"divider\"&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$240,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=\"pay-input\"&gt;&lt;div class=\"description\"&gt;&lt;p&gt;Expected pay range for all other US locations.&lt;/p&gt;&lt;/div&gt;&lt;div class=\"title\"&gt;US General&lt;/div&gt;&lt;div class=\"pay-range\"&gt;&lt;span&gt;$160,000&lt;/span&gt;&lt;span class=\"divider\"&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$220,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=\"content-conclusion\"&gt;&lt;p&gt;Example Co is headquartered in San Francisco with a global, remote workforce.&lt;/p&gt;&lt;/div&gt;"
+    },
+    {
+      "id": 9900002,
+      "title": "Software Engineer",
+      "absolute_url": "http://www.example.com/careers/jobs/9900002/?gh_jid=9900002",
+      "location": {
+        "name": "Remote, US OR Remote, Canada"
+      },
+      "first_published": "2026-12-01T09:00:00-05:00",
+      "updated_at": "2026-12-01T09:00:00-05:00",
+      "metadata": null,
+      "offices": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Example Co builds example tools.&lt;/p&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;3+ years of production full-stack experience&lt;/li&gt;&lt;/ul&gt;&lt;div class=\"content-pay-transparency\"&gt;&lt;div class=\"pay-input\"&gt;&lt;div class=\"title\"&gt;United States Base Pay Range&lt;/div&gt;&lt;div class=\"pay-range\"&gt;&lt;span&gt;$130,000&lt;/span&gt;&lt;span class=\"divider\"&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$180,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=\"content-conclusion\"&gt;&lt;p&gt;Example Co is headquartered in San Francisco with a global, remote workforce.&lt;/p&gt;&lt;/div&gt;"
+    },
+    {
+      "id": 9900003,
+      "title": "Staff Software Engineer",
+      "absolute_url": "http://www.example.com/careers/jobs/9900003/?gh_jid=9900003",
+      "location": {
+        "name": "Canada (Remote), United States (Remote)"
+      },
+      "first_published": "2026-11-06T10:00:00-05:00",
+      "updated_at": "2026-11-06T10:00:00-05:00",
+      "metadata": null,
+      "offices": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Example Co builds example tools.&lt;/p&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;8+ years of production experience&lt;/li&gt;&lt;/ul&gt;&lt;div class=\"content-pay-transparency\"&gt;&lt;div class=\"pay-input\"&gt;&lt;div class=\"title\"&gt;Canada Base Pay Range&lt;/div&gt;&lt;div class=\"pay-range\"&gt;&lt;span&gt;$150,000&lt;/span&gt;&lt;span class=\"divider\"&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$200,000 CAD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=\"pay-input\"&gt;&lt;div class=\"title\"&gt;United Kingdom Base Pay Range&lt;/div&gt;&lt;div class=\"pay-range\"&gt;&lt;span&gt;£90,000&lt;/span&gt;&lt;span class=\"divider\"&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;£120,000 GBP&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=\"pay-input\"&gt;&lt;div class=\"description\"&gt;&lt;p&gt;Expected salary range for the example metro area.&lt;/p&gt;&lt;/div&gt;&lt;div class=\"title\"&gt;US SF Bay Area (Metro Zone 3)&lt;/div&gt;&lt;div class=\"pay-range\"&gt;&lt;span&gt;$180,000&lt;/span&gt;&lt;span class=\"divider\"&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$250,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=\"pay-input\"&gt;&lt;div class=\"description\"&gt;&lt;p&gt;Expected salary range for other example metro areas.&lt;/p&gt;&lt;/div&gt;&lt;div class=\"title\"&gt;US Metro Zone 2&lt;/div&gt;&lt;div class=\"pay-range\"&gt;&lt;span&gt;$170,000&lt;/span&gt;&lt;span class=\"divider\"&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$240,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=\"pay-input\"&gt;&lt;div class=\"description\"&gt;&lt;p&gt;Expected pay range for all other US locations.&lt;/p&gt;&lt;/div&gt;&lt;div class=\"title\"&gt;US General&lt;/div&gt;&lt;div class=\"pay-range\"&gt;&lt;span&gt;$160,000&lt;/span&gt;&lt;span class=\"divider\"&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$220,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=\"content-conclusion\"&gt;&lt;p&gt;Example Co is headquartered in San Francisco with a global, remote workforce.&lt;/p&gt;&lt;/div&gt;"
+    },
+    {
+      "id": 9900004,
+      "title": "Software Engineer, Example Office",
+      "absolute_url": "http://www.example.com/careers/jobs/9900004/?gh_jid=9900004",
+      "location": {
+        "name": "San Francisco"
+      },
+      "first_published": "2026-11-06T10:00:00-05:00",
+      "updated_at": "2026-11-06T10:00:00-05:00",
+      "metadata": null,
+      "offices": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Example Co builds example tools.&lt;/p&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;3+ years of production experience&lt;/li&gt;&lt;/ul&gt;&lt;div class=\"content-pay-transparency\"&gt;&lt;/div&gt;&lt;div class=\"content-conclusion\"&gt;&lt;p&gt;Example Co is headquartered in San Francisco with a global, remote workforce.&lt;/p&gt;&lt;/div&gt;"
+    },
+    {
+      "id": 9900005,
+      "title": "Example Account Executive",
+      "absolute_url": "http://www.example.com/careers/jobs/9900005/?gh_jid=9900005",
+      "location": {
+        "name": "Remote, United States"
+      },
+      "first_published": "2026-11-06T10:00:00-05:00",
+      "updated_at": "2026-11-06T10:00:00-05:00",
+      "metadata": null,
+      "offices": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Example Co builds example tools.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;Sell example things.&lt;/p&gt;&lt;div class=\"content-pay-transparency\"&gt;&lt;/div&gt;&lt;div class=\"content-conclusion\"&gt;&lt;p&gt;Example Co is headquartered in San Francisco with a global, remote workforce.&lt;/p&gt;&lt;/div&gt;"
+    }
+  ],
+  "meta": {
+    "total": 5
+  }
+}

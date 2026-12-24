@@ -1,0 +1,67 @@
+{
+  "name": "ExampleCo",
+  "description": null,
+  "jobs": [
+    {
+      "title": "Senior Software Engineer, Example Platform", "shortcode": "EXAMPLE001",
+      "employment_type": "Full-time", "telecommuting": true, "department": "Engineering",
+      "url": "https://apply.workable.com/j/EXAMPLE001", "published_on": "2026-11-02",
+      "country": "United States", "city": "", "state": "",
+      "locations": [{"country": "United States", "countryCode": "US", "city": "", "region": null, "hidden": false}],
+      "description": "<p>Made-up description.</p><ul><li>5+ years of backend experience</li></ul><p><strong>Salary:</strong> $150,000 - $180,000 base salary + bonus</p>"
+    },
+    {
+      "title": "Software Engineer", "shortcode": "EXAMPLE002",
+      "employment_type": "", "telecommuting": true,
+      "url": "https://apply.workable.com/j/EXAMPLE002", "published_on": "2026-10-15",
+      "country": "", "city": "", "state": "",
+      "locations": [
+        {"country": "Canada", "countryCode": "CA", "city": "Toronto", "region": "Ontario", "hidden": false},
+        {"country": "United States", "countryCode": "US", "city": "Denver", "region": "Colorado", "hidden": false}
+      ],
+      "description": "<p>Made-up description with no pay listed.</p>"
+    },
+    {
+      "title": "Financial Planner - Remote", "shortcode": "EXAMPLE003",
+      "employment_type": "Full-time", "telecommuting": true, "published_on": "2026-09-01",
+      "country": "United States",
+      "locations": [{"country": "United States", "countryCode": "US", "hidden": false}],
+      "description": "<p>Made-up description.</p>"
+    },
+    {
+      "title": "Software Engineer, Example", "shortcode": "EXAMPLE004",
+      "employment_type": "Full-time", "telecommuting": false, "published_on": "2026-09-01",
+      "country": "United States", "city": "New York", "state": "New York",
+      "locations": [{"country": "United States", "countryCode": "US", "city": "New York", "region": "New York", "hidden": false}],
+      "description": "<p>Made-up description.</p>"
+    },
+    {
+      "title": "Senior Software Engineer, Example", "shortcode": "EXAMPLE005",
+      "employment_type": "Full-time", "telecommuting": true, "published_on": "2026-09-01",
+      "country": "Canada",
+      "locations": [{"country": "Canada", "countryCode": "CA", "hidden": false}],
+      "description": "<p>Made-up description.</p>"
+    },
+    {
+      "title": "Senior Software Engineer, Example", "shortcode": "EXAMPLE006",
+      "employment_type": "Full-time", "telecommuting": true, "published_on": "2026-09-01",
+      "country": "United States",
+      "locations": [{"country": "United States", "countryCode": "US", "hidden": false}],
+      "description": "<ul><li>8+ years of professional software engineering experience</li></ul>"
+    },
+    {
+      "title": "Software Engineer, Example", "shortcode": "EXAMPLE007",
+      "employment_type": "Part-time", "telecommuting": true, "published_on": "2026-09-01",
+      "country": "United States",
+      "locations": [{"country": "United States", "countryCode": "US", "hidden": false}],
+      "description": "<p>Made-up description.</p>"
+    },
+    {
+      "title": "Staff Software Engineer", "shortcode": "EXAMPLE008",
+      "employment_type": "Full-time", "telecommuting": true, "published_on": "2026-09-01",
+      "country": "United States",
+      "locations": [{"country": "United States", "countryCode": "US", "hidden": false}],
+      "description": "<p>Made-up description.</p>"
+    }
+  ]
+}
