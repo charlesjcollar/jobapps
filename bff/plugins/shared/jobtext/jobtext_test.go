@@ -91,3 +91,38 @@ func TestStartsWithAnyWordFold(t *testing.T) {
 		}
 	}
 }
+
+func TestYearsRequiredInLines(t *testing.T) {
+	for text, want := range map[string]int{
+		"- 10+ years in software engineering, with a record of delivering": 10,
+		" - 5 or more years in platform, infrastructure, or SRE roles":     5,
+		"• 4–8 years building example systems":                             4,
+		"You have 7 years in backend roles":                                7,
+		"- 3+ years of Go\n- 8+ years of backend experience":               8,
+		"Design systems that will serve us for 10 years.":                  0,
+		"Founded 12 years ago.":                                            0,
+		"We look for 6+ years of experience.\n- 2+ years in a startup":     6,
+	} {
+		got, _, ok := YearsRequiredInLines(text)
+		if got != want || ok != (want > 0) {
+			t.Errorf("YearsRequiredInLines(%q) = %d, %v; want %d", text, got, ok, want)
+		}
+	}
+}
+
+func TestNamesUSStateCode(t *testing.T) {
+	for loc, want := range map[string]bool{
+		"Seattle, WA":       true,
+		"New York, NY (HQ)": true,
+		"Washington, DC":    true,
+		"Toronto, ON":       false,
+		"Vancouver, BC":     false,
+		"London, UK":        false,
+		"Remote (US)":       false,
+		"Example City, WAX": false,
+	} {
+		if got := NamesUSStateCode(loc); got != want {
+			t.Errorf("NamesUSStateCode(%q) = %v, want %v", loc, got, want)
+		}
+	}
+}

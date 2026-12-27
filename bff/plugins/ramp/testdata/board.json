@@ -1,0 +1,50 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "id": "00000000-0000-4000-b000-000000000001", "title": "Software Engineer, Example Platform",
+      "team": "Infrastructure", "employmentType": "FullTime", "location": "New York, NY (HQ)",
+      "secondaryLocations": [{"location": "Remote (Canada)"}, {"location": "San Francisco, CA"}, {"location": "Remote (US)"}],
+      "isListed": true, "isRemote": true, "workplaceType": "Hybrid",
+      "publishedAt": "2026-10-27T10:00:00.000+00:00",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/00000000-0000-4000-b000-000000000001",
+      "descriptionPlain": "Made-up description.\n\n - 3+ years of software engineering experience",
+      "compensation": {"summaryComponents": [
+        {"compensationType": "Salary", "interval": "1 YEAR", "currencyCode": "USD", "minValue": 170000, "maxValue": 320000},
+        {"compensationType": "EquityCashValue", "interval": "1 YEAR", "currencyCode": null, "minValue": null, "maxValue": null}
+      ]}
+    },
+    {
+      "id": "00000000-0000-4000-b000-000000000002", "title": "Senior Software Engineer, Example Foundations",
+      "employmentType": "FullTime", "location": "Remote (US)", "secondaryLocations": [],
+      "isListed": true, "isRemote": true, "workplaceType": "Remote",
+      "publishedAt": "2026-11-17T10:00:00.000+00:00",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/00000000-0000-4000-b000-000000000002",
+      "descriptionPlain": "Made-up description with no years."
+    },
+    {
+      "id": "00000000-0000-4000-b000-000000000003", "title": "Software Engineer, Backend, Example Billing",
+      "employmentType": "FullTime", "location": "New York, NY (HQ)", "secondaryLocations": [{"location": "San Francisco, CA"}],
+      "isListed": true, "isRemote": false, "workplaceType": "Hybrid",
+      "publishedAt": "2026-12-14T10:00:00.000+00:00", "descriptionPlain": "Made-up."
+    },
+    {
+      "id": "00000000-0000-4000-b000-000000000004", "title": "Software Engineer, Example Canada",
+      "employmentType": "FullTime", "location": "Toronto, ON", "secondaryLocations": [{"location": "Remote (Canada)"}],
+      "isListed": true, "isRemote": true, "workplaceType": "Hybrid",
+      "publishedAt": "2026-12-14T10:00:00.000+00:00", "descriptionPlain": "Made-up."
+    },
+    {
+      "id": "00000000-0000-4000-b000-000000000005", "title": "Software Engineering Intern, Backend",
+      "employmentType": "Intern", "location": "Remote (US)", "secondaryLocations": [],
+      "isListed": true, "isRemote": true, "workplaceType": "Remote",
+      "publishedAt": "2026-09-24T10:00:00.000+00:00", "descriptionPlain": "Made-up."
+    },
+    {
+      "id": "00000000-0000-4000-b000-000000000006", "title": "Software Engineer, Frontend, Example",
+      "employmentType": "FullTime", "location": "New York, NY (HQ)", "secondaryLocations": [{"location": "Remote (US)"}],
+      "isListed": true, "isRemote": true, "workplaceType": "Hybrid",
+      "publishedAt": "2026-11-04T10:00:00.000+00:00", "descriptionPlain": "Made-up."
+    }
+  ]
+}

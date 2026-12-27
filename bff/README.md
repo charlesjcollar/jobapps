@@ -327,6 +327,56 @@ is in the US, and it's full time (kept when the employment type is blank). Pay c
 description ("$110,000 - $130,000 base salary + bonus"). (An older Ashby board named `facet` is
 empty.)
 
+### Murmuration
+
+Murmuration's job board is on Workable (account `murmuration`), read with the shared Workable client.
+Postings are marked remote, list "United States", and say "open to candidates anywhere in the United
+States". Instead of a pay range, the "Location and Compensation" section gives one starting salary
+("The starting salary for this position is $190,576"), sometimes one per level ("$196,105 at the M3
+level and $228,497 at the M4 level"); the saved salary is that figure, or the span of the levels, marked
+"starting". Requirements sometimes state years without the word "experience" ("10+ years in software
+engineering"), so lines that start with a number of years count too.
+
+### DuckDuckGo
+
+DuckDuckGo's hiring page (`duckduckgo.com/hiring`) loads its roles from Ashby (board `duck-duck-go`),
+read with the shared Ashby client. It's remote-first: a posting's location is a country ("USA
+(Remote)", "United States (Remote)") or just "Remote", which lists the countries it hires in (often 30
+or so) as secondary locations, or none. A posting is kept if a location names the US, or it's "Remote"
+with no countries listed. Pay is one figure per level and region in the description's COMPENSATION
+section ("- United States: $239,033 USD"); Ashby's compensation field doesn't always match it, so the
+description's US figure is saved, falling back to the field.
+
+### Headway
+
+Headway's job board is on Ashby (board `headway`), read with the shared Ashby client. Most remote
+postings are marked Remote, with the hubs (San Francisco, Seattle, New York) as other locations. A few
+older, always-open postings ("Senior Fullstack Software Engineer", posted 2024) have no workplace type, a
+New York primary location and "Remote" among the others; those count as remote. Pay comes from the
+compensation field. Requirements sometimes state years without the word "experience" ("5 or more
+years in platform, infrastructure, or SRE roles"); `jobtext.YearsRequiredInLines` counts those lines
+(Murmuration uses it too).
+
+### Mercury
+
+Mercury's careers page uses Greenhouse (board `mercury`). Most postings can be held from an office or
+remotely, and the location says so: "San Francisco, CA, New York, NY, Portland, OR, or Remote within
+Canada or United States"; office-only roles just name cities. A posting is kept if its location offers
+remote work in the US. Pay is in the Total Rewards section per region: usually "US employees (any
+location)", saved as is; some postings pay the big metros more ("US employees in New York City, Los
+Angeles, Seattle, or the San Francisco Bay Area" and "US employees outside of ..."), and the saved salary
+is the range outside them followed by the metro range in parentheses. Postings with the custom field
+"Hide on Mercury jobs page?" set are skipped (but still count as open for expiration).
+
+### Ramp
+
+Ramp's careers page uses Ashby (board `ramp`), read with the shared Ashby client. Most roles are Hybrid
+at the New York HQ, and the remote option shows up as another location: "New York, NY (HQ)" with "San
+Francisco, CA", "Remote (US)" and "Remote (Canada)". A posting is kept if one of its locations is remote
+in the US ("Remote (US)"), or it's marked Remote with a US location, including a "City, ST" one
+(`jobtext.NamesUSStateCode`). Pay comes from the compensation field. "Senior Engineer, Backend, ..." is an
+allowed title prefix here.
+
 ### Companies that can't be scanned
 
 - **Indeed** (checked 2026-11). Indeed lists its own jobs only on its own site

@@ -1,0 +1,57 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "id": "00000000-0000-4000-a000-000000000001", "title": "Senior Software Engineer - Example Infrastructure",
+      "department": "All Cost Centers", "team": "Engineering",
+      "employmentType": "FullTime", "location": "Remote", "secondaryLocations": [],
+      "isListed": true, "isRemote": true, "workplaceType": "Remote",
+      "publishedAt": "2026-10-02T10:00:00.000+00:00",
+      "jobUrl": "https://jobs.ashbyhq.com/headway/00000000-0000-4000-a000-000000000001",
+      "descriptionPlain": "Made-up description.\n\n - 5 or more years in example platform roles\n - Production experience with example systems",
+      "compensation": {"summaryComponents": [
+        {"compensationType": "EquityCashValue", "interval": "1 YEAR", "currencyCode": null, "minValue": null, "maxValue": null},
+        {"compensationType": "Salary", "interval": "1 YEAR", "currencyCode": "USD", "minValue": 180000, "maxValue": 260000}
+      ]}
+    },
+    {
+      "id": "00000000-0000-4000-a000-000000000002", "title": "Senior Fullstack Software Engineer",
+      "department": "All Cost Centers", "team": "Engineering",
+      "employmentType": "FullTime", "location": "New York, NY",
+      "secondaryLocations": [{"location": "San Francisco, CA"}, {"location": "Remote"}],
+      "isListed": true, "isRemote": null, "workplaceType": null,
+      "publishedAt": "2024-09-09T10:00:00.000+00:00",
+      "jobUrl": "https://jobs.ashbyhq.com/headway/00000000-0000-4000-a000-000000000002",
+      "descriptionPlain": "Made-up description with no years.",
+      "compensation": {"summaryComponents": [
+        {"compensationType": "Salary", "interval": "1 YEAR", "currencyCode": "USD", "minValue": 180000, "maxValue": 260000}
+      ]}
+    },
+    {
+      "id": "00000000-0000-4000-a000-000000000003", "title": "Senior Software Engineer, Example Platform",
+      "employmentType": "FullTime", "location": "Remote", "secondaryLocations": [],
+      "isListed": true, "isRemote": true, "workplaceType": "Remote",
+      "publishedAt": "2026-11-01T10:00:00.000+00:00",
+      "jobUrl": "https://jobs.ashbyhq.com/headway/00000000-0000-4000-a000-000000000003",
+      "descriptionPlain": " - 8 or more years in backend engineering roles"
+    },
+    {
+      "id": "00000000-0000-4000-a000-000000000004", "title": "Staff Software Engineer, Example",
+      "employmentType": "FullTime", "location": "Remote", "secondaryLocations": [],
+      "isListed": true, "isRemote": true, "workplaceType": "Remote",
+      "publishedAt": "2026-11-01T10:00:00.000+00:00", "descriptionPlain": "Made-up."
+    },
+    {
+      "id": "00000000-0000-4000-a000-000000000005", "title": "Senior Engineering Manager - Example",
+      "employmentType": "FullTime", "location": "New York City", "secondaryLocations": [{"location": "Seattle, WA"}],
+      "isListed": true, "isRemote": true, "workplaceType": "Hybrid",
+      "publishedAt": "2026-11-01T10:00:00.000+00:00", "descriptionPlain": "Made-up."
+    },
+    {
+      "id": "00000000-0000-4000-a000-000000000006", "title": "Senior Backend Software Engineer, Example Office",
+      "employmentType": "FullTime", "location": "New York City", "secondaryLocations": [{"location": "Seattle, WA"}],
+      "isListed": true, "isRemote": false, "workplaceType": "Hybrid",
+      "publishedAt": "2026-11-01T10:00:00.000+00:00", "descriptionPlain": "Made-up."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "id": "00000000-0000-4000-9000-000000000001", "title": "Senior Software Engineer, Example Search",
+      "employmentType": "FullTime", "location": "Remote",
+      "secondaryLocations": [{"location": "Exampleland (Remote)"}, {"location": "USA (Remote)"}],
+      "isListed": true, "isRemote": true, "workplaceType": "Remote",
+      "publishedAt": "2026-12-01T10:00:00.000+00:00",
+      "jobUrl": "https://jobs.ashbyhq.com/duck-duck-go/00000000-0000-4000-9000-000000000001",
+      "descriptionPlain": "WHO WE ARE\n\nMade-up description of a remote-first example team.\n\nABOUT YOU\n\n - You have 5+ years of experience in backend development.\n\nCOMPENSATION\n\nCompensation is transparent across the organization:\n\n - United States: $200,000 USD\n\n - Exampleland: E$150,000 EXD",
+      "compensation": {"summaryComponents": [
+        {"compensationType": "EquityPercentage", "interval": "1 YEAR", "currencyCode": null, "minValue": null, "maxValue": null},
+        {"compensationType": "Salary", "interval": "1 YEAR", "currencyCode": "USD", "minValue": 190000, "maxValue": 190000}
+      ]}
+    },
+    {
+      "id": "00000000-0000-4000-9000-000000000002", "title": "Backend Engineer",
+      "employmentType": "FullTime", "location": "Remote", "secondaryLocations": [],
+      "isListed": true, "isRemote": true, "workplaceType": "Remote",
+      "publishedAt": "2026-11-15T10:00:00.000+00:00",
+      "jobUrl": "https://jobs.ashbyhq.com/duck-duck-go/00000000-0000-4000-9000-000000000002",
+      "descriptionPlain": "Made-up description with no US pay line.",
+      "compensation": {"summaryComponents": [
+        {"compensationType": "Salary", "interval": "1 YEAR", "currencyCode": "USD", "minValue": 170000, "maxValue": 170000}
+      ]}
+    },
+    {
+      "id": "00000000-0000-4000-9000-000000000003", "title": "Staff Software Engineer, Example",
+      "employmentType": "FullTime", "location": "Remote", "secondaryLocations": [],
+      "isListed": true, "isRemote": true, "workplaceType": "Remote",
+      "publishedAt": "2026-11-01T10:00:00.000+00:00",
+      "jobUrl": "https://jobs.ashbyhq.com/duck-duck-go/00000000-0000-4000-9000-000000000003",
+      "descriptionPlain": "Made-up."
+    },
+    {
+      "id": "00000000-0000-4000-9000-000000000004", "title": "Senior Software Engineer, Example Europe",
+      "employmentType": "FullTime", "location": "Remote",
+      "secondaryLocations": [{"location": "Exampleland (Remote)"}, {"location": "UK (Remote)"}],
+      "isListed": true, "isRemote": true, "workplaceType": "Remote",
+      "publishedAt": "2026-11-01T10:00:00.000+00:00",
+      "jobUrl": "https://jobs.ashbyhq.com/duck-duck-go/00000000-0000-4000-9000-000000000004",
+      "descriptionPlain": "Made-up."
+    },
+    {
+      "id": "00000000-0000-4000-9000-000000000005", "title": "Example Procurement Services (contract)",
+      "employmentType": "Contract", "location": "United States (Remote)", "secondaryLocations": [],
+      "isListed": true, "isRemote": true, "workplaceType": "Remote",
+      "publishedAt": "2026-11-01T10:00:00.000+00:00",
+      "jobUrl": "https://jobs.ashbyhq.com/duck-duck-go/00000000-0000-4000-9000-000000000005",
+      "descriptionPlain": "Made-up."
+    },
+    {
+      "id": "00000000-0000-4000-9000-000000000006", "title": "Senior Software Engineer, Hidden",
+      "employmentType": "FullTime", "location": "USA (Remote)",
+      "isListed": false, "isRemote": true, "workplaceType": "Remote",
+      "descriptionPlain": ""
+    }
+  ]
+}

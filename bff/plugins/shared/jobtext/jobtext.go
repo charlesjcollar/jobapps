@@ -121,6 +121,25 @@ func YearsRequiredWithSource(text string) (years int, sentence string, ok bool) 
 	return best, bestSentence, found
 }
 
+// leadingYearsRe matches a requirement line that starts with a number of
+// years: "10+ years in software engineering", "4–6 years of ...", "5 or more
+// years in platform roles". A range counts by its lower end.
+var leadingYearsRe = regexp.MustCompile(`(?im)^[ \t]*(?:[-•*][ \t]*)?(?:You have[ \t]+)?(\d{1,2})[ \t]*(?:\+|or more|(?:-|–|to)[ \t]*\d{1,2}[ \t]*\+?)?[ \t]*years?\b.*$`)
+
+// YearsRequiredInLines is YearsRequiredWithSource, also counting requirement
+// lines that start with a number of years, which often leave out the word
+// "experience" ("- 10+ years in software engineering"). It returns whichever
+// asks for more.
+func YearsRequiredInLines(text string) (years int, source string, ok bool) {
+	years, source, ok = YearsRequiredWithSource(text)
+	for _, m := range leadingYearsRe.FindAllStringSubmatch(text, -1) {
+		if n, err := strconv.Atoi(m[1]); err == nil && n > 0 && n <= 30 && n > years {
+			years, source, ok = n, strings.TrimSpace(m[0]), true
+		}
+	}
+	return years, source, ok
+}
+
 func parseNum(s string) (int, bool) {
 	if n, err := strconv.Atoi(s); err == nil {
 		return n, true

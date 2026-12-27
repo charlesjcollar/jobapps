@@ -1,5 +1,7 @@
 package jobtext
 
+import "regexp"
+
 // USPlaces are the names that mark a location as being in the United States:
 // the country's own names, the 50 states, and Washington, D.C. Match them as
 // whole words (ContainsAnyWordFold), e.g. on Okta's "Oregon Remote" offices.
@@ -14,3 +16,12 @@ var USPlaces = []string{
 	"Virginia", "Washington", "West Virginia", "Wisconsin", "Wyoming", "District of Columbia",
 	"D.C", "DC", // no trailing "." so whole-word matching works
 }
+
+// usStateCode matches a US state's postal code after a comma, as in "City,
+// ST": "Seattle, WA", "New York, NY (HQ)". Canadian provinces ("Toronto, ON")
+// don't match.
+var usStateCode = regexp.MustCompile(`,\s*(?:A[KLRZ]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])\b`)
+
+// NamesUSStateCode reports whether a location names a US state by its postal
+// code after a comma ("Seattle, WA").
+func NamesUSStateCode(location string) bool { return usStateCode.MatchString(location) }

@@ -1,0 +1,231 @@
+{
+  "jobs": [
+    {
+      "id": 9600001,
+      "title": "Senior Backend Engineer - Example Product",
+      "absolute_url": "https://job-boards.greenhouse.io/mercury/jobs/9600001",
+      "location": {
+        "name": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States"
+      },
+      "first_published": "2026-11-05T10:00:00-05:00",
+      "updated_at": "2026-11-05T10:00:00-05:00",
+      "metadata": [
+        {
+          "id": 1,
+          "name": "Hide on Mercury jobs page?",
+          "value": null,
+          "value_type": "yes_no"
+        }
+      ],
+      "offices": [
+        {
+          "id": 1,
+          "name": "Any Office or Remote",
+          "location": null
+        }
+      ],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Made-up description.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Has 3-7 years of experience building example systems&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;#LI-EX1&lt;/p&gt;&lt;h3&gt;Total Rewards&lt;/h3&gt;&lt;p&gt;Our target new hire base salary ranges for this role are the following:&lt;/p&gt;&lt;p&gt;US employees (any location):&lt;/p&gt;&lt;div&gt;$160,000&lt;/div&gt;&lt;div&gt;&amp;mdash;&lt;/div&gt;&lt;div&gt;$200,000 USD&lt;/div&gt;&lt;p&gt;Canadian employees (any location):&lt;/p&gt;&lt;div&gt;$150,000&lt;/div&gt;&lt;div&gt;&amp;mdash;&lt;/div&gt;&lt;div&gt;$190,000 CAD&lt;/div&gt;"
+    },
+    {
+      "id": 9600002,
+      "title": "Senior Software Engineer - Example Treasury",
+      "absolute_url": "https://job-boards.greenhouse.io/mercury/jobs/9600002",
+      "location": {
+        "name": "San Francisco, CA, New York, NY, Portland, OR, or Remote within United States"
+      },
+      "first_published": "2026-11-01T10:00:00-05:00",
+      "updated_at": "2026-11-01T10:00:00-05:00",
+      "metadata": [
+        {
+          "id": 1,
+          "name": "Hide on Mercury jobs page?",
+          "value": null,
+          "value_type": "yes_no"
+        }
+      ],
+      "offices": [
+        {
+          "id": 1,
+          "name": "Any Office or Remote",
+          "location": null
+        }
+      ],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Made-up description.&lt;/p&gt;&lt;h3&gt;Total Rewards&lt;/h3&gt;&lt;p&gt;Our target new hire base salary ranges for this role are the following:&lt;/p&gt;&lt;p&gt;US employees in San Francisco:&lt;/p&gt;&lt;div&gt;$210,000&lt;/div&gt;&lt;div&gt;&amp;mdash;&lt;/div&gt;&lt;div&gt;$260,000 USD&lt;/div&gt;&lt;p&gt;US employees (any location):&lt;/p&gt;&lt;div&gt;$190,000&lt;/div&gt;&lt;div&gt;&amp;mdash;&lt;/div&gt;&lt;div&gt;$240,000 USD&lt;/div&gt;"
+    },
+    {
+      "id": 9600003,
+      "title": "Senior Software Engineer - Example Office",
+      "absolute_url": "https://job-boards.greenhouse.io/mercury/jobs/9600003",
+      "location": {
+        "name": "New York, NY; San Francisco, CA"
+      },
+      "first_published": "2026-11-01T10:00:00-05:00",
+      "updated_at": "2026-11-01T10:00:00-05:00",
+      "metadata": [
+        {
+          "id": 1,
+          "name": "Hide on Mercury jobs page?",
+          "value": null,
+          "value_type": "yes_no"
+        }
+      ],
+      "offices": [
+        {
+          "id": 1,
+          "name": "Any Office or Remote",
+          "location": null
+        }
+      ],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Made-up.&lt;/p&gt;"
+    },
+    {
+      "id": 9600004,
+      "title": "Senior Engineering Manager - Example",
+      "absolute_url": "https://job-boards.greenhouse.io/mercury/jobs/9600004",
+      "location": {
+        "name": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States"
+      },
+      "first_published": "2026-11-01T10:00:00-05:00",
+      "updated_at": "2026-11-01T10:00:00-05:00",
+      "metadata": [
+        {
+          "id": 1,
+          "name": "Hide on Mercury jobs page?",
+          "value": null,
+          "value_type": "yes_no"
+        }
+      ],
+      "offices": [
+        {
+          "id": 1,
+          "name": "Any Office or Remote",
+          "location": null
+        }
+      ],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Made-up.&lt;/p&gt;"
+    },
+    {
+      "id": 9600005,
+      "title": "Senior Software Engineer - Example Hidden",
+      "absolute_url": "https://job-boards.greenhouse.io/mercury/jobs/9600005",
+      "location": {
+        "name": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States"
+      },
+      "first_published": "2026-11-01T10:00:00-05:00",
+      "updated_at": "2026-11-01T10:00:00-05:00",
+      "metadata": [
+        {
+          "id": 1,
+          "name": "Hide on Mercury jobs page?",
+          "value": true,
+          "value_type": "yes_no"
+        }
+      ],
+      "offices": [
+        {
+          "id": 1,
+          "name": "Any Office or Remote",
+          "location": null
+        }
+      ],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Made-up.&lt;/p&gt;"
+    },
+    {
+      "id": 9600006,
+      "title": "Senior Software Engineer - Example Veteran",
+      "absolute_url": "https://job-boards.greenhouse.io/mercury/jobs/9600006",
+      "location": {
+        "name": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States"
+      },
+      "first_published": "2026-11-01T10:00:00-05:00",
+      "updated_at": "2026-11-01T10:00:00-05:00",
+      "metadata": [
+        {
+          "id": 1,
+          "name": "Hide on Mercury jobs page?",
+          "value": null,
+          "value_type": "yes_no"
+        }
+      ],
+      "offices": [
+        {
+          "id": 1,
+          "name": "Any Office or Remote",
+          "location": null
+        }
+      ],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;ul&gt;&lt;li&gt;8+ years of software engineering experience&lt;/li&gt;&lt;/ul&gt;"
+    },
+    {
+      "id": 9600007,
+      "title": "Software Engineer - Example Canada",
+      "absolute_url": "https://job-boards.greenhouse.io/mercury/jobs/9600007",
+      "location": {
+        "name": "Toronto, ON, or Remote within Canada"
+      },
+      "first_published": "2026-11-01T10:00:00-05:00",
+      "updated_at": "2026-11-01T10:00:00-05:00",
+      "metadata": [
+        {
+          "id": 1,
+          "name": "Hide on Mercury jobs page?",
+          "value": null,
+          "value_type": "yes_no"
+        }
+      ],
+      "offices": [
+        {
+          "id": 1,
+          "name": "Any Office or Remote",
+          "location": null
+        }
+      ],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Made-up.&lt;/p&gt;"
+    }
+  ],
+  "meta": {
+    "total": 7
+  }
+}
