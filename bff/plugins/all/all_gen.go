@@ -5,6 +5,7 @@
 package all
 
 import (
+	_ "jobapps/bff/plugins/acorns"
 	_ "jobapps/bff/plugins/affirm"
 	_ "jobapps/bff/plugins/airbnb"
 	_ "jobapps/bff/plugins/alpaca"
@@ -27,6 +28,7 @@ import (
 	_ "jobapps/bff/plugins/ramp"
 	_ "jobapps/bff/plugins/stripe"
 	_ "jobapps/bff/plugins/tekmetric"
+	_ "jobapps/bff/plugins/toast"
 	_ "jobapps/bff/plugins/upstart"
 	_ "jobapps/bff/plugins/wikimedia"
 )

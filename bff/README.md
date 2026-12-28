@@ -377,6 +377,26 @@ in the US ("Remote (US)"), or it's marked Remote with a US location, including a
 (`jobtext.NamesUSStateCode`). Pay comes from the compensation field. "Senior Engineer, Backend, ..." is an
 allowed title prefix here.
 
+### Toast
+
+Toast's careers site (`careers.toasttab.com`) is built on Greenhouse (board `toast`), and the plugin
+reads Greenhouse's API rather than the site, whose robots.txt asks crawlers not to run searches. Remote
+US roles say so in the location, in several spellings ("Remote, US", "Remote - US", "Remote USA",
+"Remote, United States"); Canadian ones say "Remote - Canada". Some postings list an office instead and
+give the real answer at the top of the description ("Location: Remote, US", "Location(s): US (remote),
+Boston (hybrid), or New York (hybrid)"); those count, and the description's line is saved as the
+location. Pay is listed per geographic zone, and all zones are saved ("Zone A: $159,000 – $254,000; Zone
+B: ...; Zone C: ...").
+
+### Acorns
+
+Acorns' careers page (`acorns.com/career-opportunities`) loads its postings from Ashby (board `Acorns`,
+capitalized). Acorns is remote-first and hires in the US, so almost every posting's location is just
+"Remote", with no country; the plugin counts that as remote in the US. The compensation field is empty,
+so pay comes from the description's closing line ("The pay range for this position ... is expected to
+be between $188,200 and $221,400/year", sometimes with a dash or without dollar signs). Hourly ranges
+aren't saved.
+
 ### Companies that can't be scanned
 
 - **Indeed** (checked 2026-11). Indeed lists its own jobs only on its own site

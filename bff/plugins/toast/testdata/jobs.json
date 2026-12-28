@@ -1,0 +1,189 @@
+{
+  "jobs": [
+    {
+      "id": 9500001,
+      "title": "Senior Software Engineer, Example Payroll",
+      "absolute_url": "https://careers.example.com/jobs?gh_jid=9500001",
+      "location": {
+        "name": "Remote, US "
+      },
+      "first_published": "2026-09-29T10:00:00-04:00",
+      "updated_at": "2026-09-29T10:00:00-04:00",
+      "metadata": [
+        {
+          "id": 1,
+          "name": "External Posting Category",
+          "value": "Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "offices": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Made-up description.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;5+ years of back-end experience with an object-oriented language.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The base salary range for this role is below.&lt;/p&gt;&lt;p&gt;&lt;a href=&#x27;#&#x27;&gt;Geographic Pay Zone Philosophy&lt;/a&gt;.&lt;/p&gt;&lt;div&gt;&lt;span&gt;Zone A&lt;/span&gt;&lt;span&gt;$150,000&lt;/span&gt;&lt;span&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$240,000 USD&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;Zone B&lt;/span&gt;&lt;span&gt;$130,000&lt;/span&gt;&lt;span&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$210,000 USD&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;Zone C&lt;/span&gt;&lt;span&gt;$120,000&lt;/span&gt;&lt;span&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$190,000 USD&lt;/span&gt;&lt;/div&gt;"
+    },
+    {
+      "id": 9500002,
+      "title": "Senior Software Engineer, Example Onboarding",
+      "absolute_url": "https://careers.example.com/jobs?gh_jid=9500002",
+      "location": {
+        "name": "Example City, MA"
+      },
+      "first_published": "2026-11-01T10:00:00-05:00",
+      "updated_at": "2026-11-01T10:00:00-05:00",
+      "metadata": [
+        {
+          "id": 1,
+          "name": "External Posting Category",
+          "value": "Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "offices": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Senior Software Engineer, Example Onboarding&lt;/p&gt;&lt;p&gt;Location:&lt;/p&gt;&lt;p&gt;Remote, US&lt;/p&gt;&lt;p&gt;Made-up description with no pay.&lt;/p&gt;"
+    },
+    {
+      "id": 9500003,
+      "title": "Senior Software Engineer, Example Canada",
+      "absolute_url": "https://careers.example.com/jobs?gh_jid=9500003",
+      "location": {
+        "name": "Remote - Canada"
+      },
+      "first_published": "2026-11-01T10:00:00-05:00",
+      "updated_at": "2026-11-01T10:00:00-05:00",
+      "metadata": [
+        {
+          "id": 1,
+          "name": "External Posting Category",
+          "value": "Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "offices": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Made-up.&lt;/p&gt;&lt;p&gt;The base salary range for this role is below.&lt;/p&gt;&lt;p&gt;&lt;a href=&#x27;#&#x27;&gt;Geographic Pay Zone Philosophy&lt;/a&gt;.&lt;/p&gt;&lt;div&gt;&lt;span&gt;Zone A&lt;/span&gt;&lt;span&gt;$1&lt;/span&gt;&lt;span&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$2 USD&lt;/span&gt;&lt;/div&gt;"
+    },
+    {
+      "id": 9500004,
+      "title": "Staff Software Engineer, Example",
+      "absolute_url": "https://careers.example.com/jobs?gh_jid=9500004",
+      "location": {
+        "name": "Remote - US"
+      },
+      "first_published": "2026-11-01T10:00:00-05:00",
+      "updated_at": "2026-11-01T10:00:00-05:00",
+      "metadata": [
+        {
+          "id": 1,
+          "name": "External Posting Category",
+          "value": "Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "offices": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Made-up.&lt;/p&gt;"
+    },
+    {
+      "id": 9500005,
+      "title": "Senior Software Engineer, Example Office",
+      "absolute_url": "https://careers.example.com/jobs?gh_jid=9500005",
+      "location": {
+        "name": "Example City, MA"
+      },
+      "first_published": "2026-11-01T10:00:00-05:00",
+      "updated_at": "2026-11-01T10:00:00-05:00",
+      "metadata": [
+        {
+          "id": 1,
+          "name": "External Posting Category",
+          "value": "Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "offices": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Location:&lt;/p&gt;&lt;p&gt;Example City, MA (hybrid)&lt;/p&gt;"
+    },
+    {
+      "id": 9500006,
+      "title": "Senior Software Engineer, Example Veteran",
+      "absolute_url": "https://careers.example.com/jobs?gh_jid=9500006",
+      "location": {
+        "name": "Remote - USA"
+      },
+      "first_published": "2026-11-01T10:00:00-05:00",
+      "updated_at": "2026-11-01T10:00:00-05:00",
+      "metadata": [
+        {
+          "id": 1,
+          "name": "External Posting Category",
+          "value": "Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "offices": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;ul&gt;&lt;li&gt;8+ years of experience with object-oriented languages&lt;/li&gt;&lt;/ul&gt;"
+    },
+    {
+      "id": 9500007,
+      "title": "Senior Software Engineer, Example Dublin",
+      "absolute_url": "https://careers.example.com/jobs?gh_jid=9500007",
+      "location": {
+        "name": "Dublin, Ireland"
+      },
+      "first_published": "2026-11-01T10:00:00-05:00",
+      "updated_at": "2026-11-01T10:00:00-05:00",
+      "metadata": [
+        {
+          "id": 1,
+          "name": "External Posting Category",
+          "value": "Engineering",
+          "value_type": "single_select"
+        }
+      ],
+      "offices": [],
+      "departments": [
+        {
+          "id": 1,
+          "name": "Engineering"
+        }
+      ],
+      "content": "&lt;p&gt;Made-up.&lt;/p&gt;"
+    }
+  ],
+  "meta": {
+    "total": 7
+  }
+}
