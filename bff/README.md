@@ -68,6 +68,7 @@ plugins/
     ashby/             client for Ashby job boards (one request, includes structured pay; or the
                        hosted pages, for boards with the API turned off)
     workable/          client for Workable job boards (one request returns every posting)
+    workday/           client for Workday career sites (paged search, then one request per posting)
     successfactors/    client for SAP SuccessFactors career sites (HTML search and posting pages)
     jobtext/           HTML to text, years-of-experience and salary parsing, US place names
   netflix/             one folder per company
@@ -396,6 +397,18 @@ capitalized). Acorns is remote-first and hires in the US, so almost every postin
 so pay comes from the description's closing line ("The pay range for this position ... is expected to
 be between $188,200 and $221,400/year", sometimes with a dash or without dollar signs). Hourly ranges
 aren't saved.
+
+### Zillow
+
+Zillow's careers site is on Workday (`zillow.wd5.myworkdayjobs.com/Zillow_Group_External`), read with
+the shared Workday client: a paged search (20 per page, about 11 pages) lists every posting, then one
+request per posting whose title and listed location pass. Workday's search is a POST, so the shared `web`
+client has `PostJSON`, with the same pacing and retries as GET. Workday answers 429 after a burst of
+requests a second or so apart, so Zillow's requests are 3 seconds apart and a scan takes a minute or two.
+Remote US roles are listed as "Remote-USA" or a state ("Remote-CA") with the workplace type Remote.
+Titles are "Software Development Engineer" and "Senior Software Development Engineer". Years are stated
+plainly ("8+ years of professional software engineering experience"), and postings that don't say are
+kept. Pay is listed per group of states; the saved salary spans them, marked "(by state)".
 
 ### Companies that can't be scanned
 

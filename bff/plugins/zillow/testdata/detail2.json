@@ -1,0 +1,16 @@
+{
+ "jobPostingInfo": {
+  "id": "ex2",
+  "title": "Senior Software Development Engineer, Example Platform",
+  "location": "Remote-USA",
+  "startDate": "2026-12-02",
+  "timeType": "Full time",
+  "remoteType": "Remote",
+  "jobReqId": "EX0002",
+  "externalUrl": "https://example.myworkdayjobs.com/Example_Site/job/Remote-USA/Example-2_EX0002-1",
+  "country": {
+   "descriptor": "United States of America"
+  },
+  "jobDescription": "<p>Base pay range is $156,200.00 - $262,600.00 annually.</p><ul><li>Experience building example systems</li></ul>"
+ }
+}

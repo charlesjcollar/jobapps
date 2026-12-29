@@ -31,4 +31,5 @@ import (
 	_ "jobapps/bff/plugins/toast"
 	_ "jobapps/bff/plugins/upstart"
 	_ "jobapps/bff/plugins/wikimedia"
+	_ "jobapps/bff/plugins/zillow"
 )

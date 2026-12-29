@@ -126,3 +126,11 @@ func TestNamesUSStateCode(t *testing.T) {
 		}
 	}
 }
+
+func TestIsUSStateCode(t *testing.T) {
+	for code, want := range map[string]bool{"CA": true, "wa": true, "DC": true, " TX ": true, "ON": false, "UK": false, "USA": false, "": false} {
+		if got := IsUSStateCode(code); got != want {
+			t.Errorf("IsUSStateCode(%q) = %v, want %v", code, got, want)
+		}
+	}
+}

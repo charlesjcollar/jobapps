@@ -1,0 +1,16 @@
+{
+ "jobPostingInfo": {
+  "id": "ex3",
+  "title": "Senior Software Development Engineer, Example Veteran",
+  "location": "Remote-USA",
+  "startDate": "2026-12-21",
+  "timeType": "Full time",
+  "remoteType": "Remote",
+  "jobReqId": "EX0003",
+  "externalUrl": "https://example.myworkdayjobs.com/Example_Site/job/Remote-USA/Example-3_EX0003-1",
+  "country": {
+   "descriptor": "United States of America"
+  },
+  "jobDescription": "<ul><li>8+ years of professional software engineering experience</li></ul>"
+ }
+}

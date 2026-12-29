@@ -1,0 +1,16 @@
+{
+ "jobPostingInfo": {
+  "id": "ex8",
+  "title": "Software Development Engineer, Example Hybrid",
+  "location": "Example City",
+  "startDate": "2026-12-21",
+  "timeType": "Full time",
+  "remoteType": "Hybrid",
+  "jobReqId": "EX0008",
+  "externalUrl": "https://example.myworkdayjobs.com/Example_Site/job/Example City/Example-8_EX0008-1",
+  "country": {
+   "descriptor": "United States of America"
+  },
+  "jobDescription": "<p>Made-up.</p>"
+ }
+}

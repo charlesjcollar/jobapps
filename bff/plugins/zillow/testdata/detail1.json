@@ -1,0 +1,16 @@
+{
+ "jobPostingInfo": {
+  "id": "ex1",
+  "title": "Software Development Engineer, Example Full Stack",
+  "location": "Remote-USA",
+  "startDate": "2026-12-21",
+  "timeType": "Full time",
+  "remoteType": "Remote",
+  "jobReqId": "EX0001",
+  "externalUrl": "https://example.myworkdayjobs.com/Example_Site/job/Remote-USA/Example-1_EX0001-1",
+  "country": {
+   "descriptor": "United States of America"
+  },
+  "jobDescription": "<p>Made-up.</p><p>In Example State A and Example State B the standard base pay range for this role is $132,400.00 - $222,600.00 annually.</p><p>In Example State C the standard base pay range for this role is $125,800.00 - $211,400.00 annually.</p><ul><li>3+ years of professional software engineering experience</li></ul>"
+ }
+}

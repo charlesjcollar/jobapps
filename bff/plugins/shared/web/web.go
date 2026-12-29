@@ -7,6 +7,7 @@
 package web
 
 import (
+	"bytes"
 	"context"
 	"crypto/tls"
 	"crypto/x509"
@@ -60,13 +61,18 @@ func New() *Client {
 
 // HTTPError is a non-2xx response.
 type HTTPError struct {
+	Method string // "" means GET
 	URL    string
 	Status int
 	Body   string // first part of the body, for debugging
 }
 
 func (e *HTTPError) Error() string {
-	msg := fmt.Sprintf("GET %s: %d %s", e.URL, e.Status, http.StatusText(e.Status))
+	method := e.Method
+	if method == "" {
+		method = http.MethodGet
+	}
+	msg := fmt.Sprintf("%s %s: %d %s", method, e.URL, e.Status, http.StatusText(e.Status))
 	if e.Body != "" {
 		msg += ": " + e.Body
 	}
@@ -85,8 +91,32 @@ func (c *Client) GetJSON(ctx context.Context, rawURL string, v any) error {
 	return nil
 }
 
+// PostJSON sends reqBody as JSON to url and decodes the JSON response into v,
+// with the same pacing and retries as Get. Use it only for read-only APIs
+// that take their query as a POST body (e.g. Workday's job search).
+func (c *Client) PostJSON(ctx context.Context, rawURL string, reqBody, v any) error {
+	payload, err := json.Marshal(reqBody)
+	if err != nil {
+		return fmt.Errorf("POST %s: encoding request: %w", rawURL, err)
+	}
+	body, err := c.send(ctx, http.MethodPost, rawURL, payload)
+	if err != nil {
+		return err
+	}
+	if err := json.Unmarshal(body, v); err != nil {
+		return fmt.Errorf("POST %s: decoding JSON (the site may have changed): %w; body starts: %s", rawURL, err, snippet(body))
+	}
+	return nil
+}
+
 // Get fetches url and returns the body, retrying rate limits and server errors.
 func (c *Client) Get(ctx context.Context, rawURL string) ([]byte, error) {
+	return c.send(ctx, http.MethodGet, rawURL, nil)
+}
+
+// send makes a request, retrying rate limits and server errors. payload, if
+// not nil, is sent as a JSON body.
+func (c *Client) send(ctx context.Context, method, rawURL string, payload []byte) ([]byte, error) {
 	u, err := url.Parse(rawURL)
 	if err != nil {
 		return nil, fmt.Errorf("bad URL %q: %w", rawURL, err)
@@ -99,9 +129,9 @@ func (c *Client) Get(ctx context.Context, rawURL string) ([]byte, error) {
 			return nil, err
 		}
 		start := time.Now()
-		body, retryAfter, err := c.do(ctx, rawURL)
+		body, retryAfter, err := c.do(ctx, method, rawURL, payload)
 		h.finished(c.MinInterval)
-		log.Debug("GET", "url", rawURL, "attempt", attempt+1, "took", time.Since(start).Round(time.Millisecond), "err", err)
+		log.Debug(method, "url", rawURL, "attempt", attempt+1, "took", time.Since(start).Round(time.Millisecond), "err", err)
 		if err == nil {
 			return body, nil
 		}
@@ -130,29 +160,40 @@ func (c *Client) Get(ctx context.Context, rawURL string) ([]byte, error) {
 	}
 }
 
-func (c *Client) do(ctx context.Context, rawURL string) (body []byte, retryAfter time.Duration, err error) {
-	req, err := http.NewRequestWithContext(ctx, http.MethodGet, rawURL, nil)
+func (c *Client) do(ctx context.Context, method, rawURL string, payload []byte) (body []byte, retryAfter time.Duration, err error) {
+	var reqBody io.Reader
+	if payload != nil {
+		reqBody = bytes.NewReader(payload)
+	}
+	req, err := http.NewRequestWithContext(ctx, method, rawURL, reqBody)
 	if err != nil {
 		return nil, 0, err
 	}
 	req.Header.Set("User-Agent", c.UserAgent)
 	req.Header.Set("Accept", "application/json, text/html;q=0.9, */*;q=0.8")
+	if payload != nil {
+		req.Header.Set("Content-Type", "application/json")
+	}
 
 	res, err := c.HTTP.Do(req)
 	if err != nil {
-		return nil, 0, fmt.Errorf("GET %s: %w", rawURL, err)
+		return nil, 0, fmt.Errorf("%s %s: %w", method, rawURL, err)
 	}
 	defer res.Body.Close()
 
 	body, err = io.ReadAll(io.LimitReader(res.Body, c.MaxBodyBytes+1))
 	if err != nil {
-		return nil, 0, fmt.Errorf("GET %s: reading body: %w", rawURL, err)
+		return nil, 0, fmt.Errorf("%s %s: reading body: %w", method, rawURL, err)
 	}
 	if int64(len(body)) > c.MaxBodyBytes {
-		return nil, 0, fmt.Errorf("GET %s: response larger than %d bytes", rawURL, c.MaxBodyBytes)
+		return nil, 0, fmt.Errorf("%s %s: response larger than %d bytes", method, rawURL, c.MaxBodyBytes)
 	}
 	if res.StatusCode < 200 || res.StatusCode > 299 {
-		return nil, parseRetryAfter(res.Header.Get("Retry-After")), &HTTPError{URL: rawURL, Status: res.StatusCode, Body: snippet(body)}
+		e := &HTTPError{URL: rawURL, Status: res.StatusCode, Body: snippet(body)}
+		if method != http.MethodGet {
+			e.Method = method
+		}
+		return nil, parseRetryAfter(res.Header.Get("Retry-After")), e
 	}
 	return body, 0, nil
 }
